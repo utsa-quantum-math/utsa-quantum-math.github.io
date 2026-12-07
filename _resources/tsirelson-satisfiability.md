@@ -1,0 +1,16 @@
+---
+title: "Tsirelson’s problem as a question of satisfiability"
+category: Preprints
+author_sort: "Aubone Iovino Tall  Tsirelson's problem as a question of satisfiability"
+contributor: "Olivia Aubone, José Iovino and Franklin D. Tall"
+rights: "© 2026 Olivia Aubone, José Iovino and Franklin D. Tall. All rights reserved. Work in progress: please link to this page rather than posting copies."
+summary: "Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from every finite-dimensional one, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that these two failures are of different logical kinds. The first is detected by a single first-order condition, a Bell inequality. The second survives every first-order condition shared by the finite-dimensional structures: for fixed numbers of settings and outcomes, the first-order theory common to all finite-dimensional tensor structures describes exactly the closure of their correlations, and one infinitary axiom, stating that the dimension is finite, recovers them exactly. Descriptive set theory makes the distinction sharp: for five binary measurements per party, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure, so no sequence of statistical tests, each with a predetermined finite number of rounds, decides in the limit whether a correlation is realizable in finite dimension."
+files:
+  - text: "Tsirelson’s problem as a question of satisfiability"
+    url: /assets/notes/tsirelson_satisfiability.pdf
+    label: PDF
+tags: [quantum foundations, logic, topology]
+files_first: true
+---
+
+Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from every finite-dimensional one, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that these two failures are of different logical kinds. The first is detected by a single first-order condition, a Bell inequality. The second survives every first-order condition shared by the finite-dimensional structures: for fixed numbers of settings and outcomes, the first-order theory common to all finite-dimensional tensor structures describes exactly the closure of their correlations, and one infinitary axiom, stating that the dimension is finite, recovers them exactly. Descriptive set theory makes the distinction sharp: for five binary measurements per party, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure, so no sequence of statistical tests, each with a predetermined finite number of rounds, decides in the limit whether a correlation is realizable in finite dimension.
