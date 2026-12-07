@@ -14,3 +14,71 @@ files_first: true
 ---
 
 Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from every finite-dimensional one, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that these two failures are of different logical kinds. The first is detected by a single first-order condition, a Bell inequality. The second is not detected by the first-order conditions common to the finite-dimensional structures: for fixed numbers of settings and outcomes, these conditions describe exactly the closure of their correlations, and a single axiom of the infinitary logic L<sub>ω₁ω</sub> of real-valued structures, stating that the dimension is finite, recovers them exactly. Descriptive set theory makes the distinction sharp. For five binary measurements per party, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure, and on an explicit curve of limits of finite-dimensional correlations, the points with a realization by tensor products of Hilbert spaces, of finite or of arbitrary dimension, are exactly those with rational parameter. Hence no sequence of statistical tests, even tests that choose adaptively when to stop, decides in the limit, among limits of finite-dimensional correlations, whether a correlation is realizable in finite dimension, or by tensor products of Hilbert spaces of any dimension.
+
+## Glossary
+
+The paper draws on quantum information, model theory and descriptive set theory. This glossary gives the working meaning of the terms a reader from one of these fields may not know. The precise definitions are in the paper.
+
+### Experiments and quantum theory
+
+**Setting and outcome.** In each round of a Bell experiment, Alice chooses one of finitely many measurements (her *setting* x) and records its *outcome* k; Bob does the same with setting y and outcome l.
+
+**Correlation.** The array p(x, y, k, l) of probabilities of the outcomes k and l given the settings x and y. For fixed numbers of settings and outcomes it is a point of a Euclidean space, and all topological statements in the paper refer to that space.
+
+**State, projection, measurement.** A state is a unit vector ψ of a Hilbert space. A measurement with outcomes 1, 2, … is a family of orthogonal projections P₁, P₂, … whose sum is the identity; outcome k has probability ⟨Pₖψ, ψ⟩.
+
+**Commuting structure.** A Hilbert space with a state and with measurements for Alice and for Bob such that each of Alice's projections commutes with each of Bob's. This is the commuting-operator description of separated laboratories; the space may be infinite-dimensional. Its correlations form the set C_qc.
+
+**Finite tensor structure.** A commuting structure in which the space is a tensor product H_A ⊗ H_B of finite-dimensional spaces, Alice's operators act on H_A and Bob's on H_B. Its correlations form the set C_q; the closure of C_q is written C̄_q.
+
+**C_qs.** The correlations of tensor products H_A ⊗ H_B of Hilbert spaces of arbitrary dimension. It lies between C_q and C̄_q.
+
+**Tsirelson's problem.** Whether the commuting and the tensor-product descriptions give the same correlations. The *approximate form* asks whether C_qc equals C̄_q; the *exact form* asks whether every correlation in C̄_q lies in C_q.
+
+**Bell inequality.** A linear inequality in the entries of the correlation that holds for every finite tensor structure and fails for some other correlation.
+
+**Synchronous correlation.** A correlation for which Alice and Bob, given the same setting, never obtain different outcomes.
+
+**Strong operator topology.** Operators Tₙ converge to T in this topology when Tₙu → Tu for every vector u (pointwise convergence); convergence in the operator norm asks that ‖Tₙ − T‖ → 0 (uniform convergence on the unit ball). The two agree in finite dimension.
+
+**Faithful normalized trace.** On a von Neumann algebra (a *-algebra of operators on a Hilbert space that contains the identity and is closed in the strong operator topology), a linear functional τ with τ(I) = 1, τ(ab) = τ(ba) and τ(a*a) > 0 whenever a ≠ 0.
+
+### Tests
+
+**Test.** A procedure that runs the experiment in rounds, choosing settings (possibly depending on earlier outcomes and on coin flips of its own), and then accepts or rejects. Its *acceptance probability* is a function of the correlation. A test may use a fixed number of rounds or choose adaptively when to stop.
+
+**Rounds.** The paper assumes that in each round, given what happened before, the outcomes have the probabilities given by one fixed correlation, the same in every round.
+
+**Decided in the limit.** A sequence of tests decides a set A of correlations in the limit if, at every correlation p under consideration, the probability that the nth test answers correctly whether p is in A tends to 1.
+
+**Hoeffding's inequality.** If an event has the same probability in each of N independent trials, the frequency of its occurrence differs from that probability by at least δ with probability at most 2exp(−2Nδ²).
+
+### Model theory
+
+**Real-valued logic.** Keisler's logic, in which formulas take real values instead of true or false. A *condition* has the form φ ≤ r, for a formula φ and a real number r. Formulas are built from the basic quantities (inner products, norms, values of operators) by rational multiples, sums, maxima, and the quantifiers sup and inf over the unit ball.
+
+**Structure and standard structure.** A structure interprets the symbols of the vocabulary. In a standard structure the domain is the closed unit ball of a Hilbert space and the symbols are interpreted by a state and by operators.
+
+**First-order condition, theory, model.** A first-order condition uses finitely many connectives and quantifiers. A theory is a set of conditions; a model of a theory is a structure satisfying all of them; a theory is satisfiable if it has a model.
+
+**L_{ω₁ω}.** The extension that also allows countable infima and suprema of formulas. A countable infimum can say "some member of this sequence of conditions holds".
+
+**Dim.** The single L_{ω₁ω} condition, a countable infimum of first-order conditions Dim_d, saying that the Hilbert space is finite-dimensional, with no bound fixed in advance. Dim_d says that the dimension is at most d.
+
+**Fin and Norm.** Fin says that each measurement has only finitely many outcomes with nonzero projection; Norm says only that the projections of each measurement sum to the identity in the strong operator topology. They differ in the order of a supremum over vectors and a countable infimum.
+
+**Common first-order theory.** The set of all first-order conditions true in every finite tensor structure with given outcome sets (written U_{K,L} in the paper).
+
+**Uniform consequence of Dim.** A first-order condition true in every model of the basic axioms satisfying Dim_d, for every d.
+
+**Ultrafilter limit and ultraproduct.** For a nonprincipal ultrafilter U on the natural numbers, every bounded sequence of reals has a unique U-limit. The ultraproduct of a sequence of structures is formed from bounded sequences of vectors, identified when their distance has U-limit 0. *Łoś's theorem*: the value of a first-order sentence in the ultraproduct is the U-limit of its values in the structures. It fails for countable infima, such as Dim.
+
+### Descriptive set theory and topology
+
+**F_σ and G_δ.** A countable union of closed sets, and a countable intersection of open sets. In the boldface notation of descriptive set theory these are 𝚺⁰₂ and 𝚷⁰₂.
+
+**𝚺⁰₂-complete.** A set is 𝚺⁰₂-complete if it is F_σ and every F_σ subset of the Cantor space is its preimage under some continuous map (a *Wadge reduction*). Such a set is not G_δ.
+
+**Baire class 1.** A function is of Baire class 1 if it is a pointwise limit of continuous functions. The indicator of a set is of Baire class 1 exactly when the set is both F_σ and G_δ (in a compact metric space).
+
+**Cantor set and comeager.** A Cantor set is a homeomorphic copy of the space of infinite binary sequences. A subset is comeager if it contains a countable intersection of dense open sets; by the Baire category theorem such a set is dense, and in a Cantor set it is uncountable.
