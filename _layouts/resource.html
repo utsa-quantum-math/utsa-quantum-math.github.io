@@ -16,6 +16,7 @@ layout: default
   {%- endcapture -%}
   {%- assign meta = meta | strip -%}
   {%- if meta != "" %}<p class="lede">{{ meta }}</p>{% endif %}
+  {%- if page.status %}<p class="status">{{ page.status }}</p>{% endif %}
 
   {%- if page.link %}
   <div class="actions">

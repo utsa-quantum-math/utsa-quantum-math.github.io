@@ -18,6 +18,8 @@ permalink: /resources/
     sorted alphabetically by author: each resource's `author_sort` gives the
     authors' last names in order, two spaces, then the title (single-author
     works come before joint works of the same first author).
+    Resources with a `status` (e.g. "To appear in ...") come first in
+    their section, in the same alphabetical order.
   {%- endcomment -%}
   {%- assign order = "Preprints|Student research|Student seminar notes|Course notes" | split: "|" -%}
   {%- assign groups = site.resources | group_by: "category" | sort: "name" -%}
@@ -26,7 +28,10 @@ permalink: /resources/
   {%- if g %}
   <h2 class="section"{% if g.name == "Course notes" %} id="course-lecture-notes"{% endif %}>{% if g.name == "Course notes" %}Course lecture notes{% else %}{{ g.name }}{% endif %}</h2>
   <ul class="talk-list">
-    {%- assign items = g.items | sort: "author_sort", "last" -%}
+    {%- assign sorted = g.items | sort: "author_sort", "last" -%}
+    {%- assign with_status = sorted | where_exp: "r", "r.status" -%}
+    {%- assign without_status = sorted | where_exp: "r", "r.status == nil" -%}
+    {%- assign items = with_status | concat: without_status -%}
     {%- for r in items %}{% include resource-row.html resource=r %}{% endfor -%}
   </ul>
   {%- endif -%}
@@ -35,7 +40,10 @@ permalink: /resources/
   {%- unless order contains g.name %}
   <h2 class="section">{{ g.name | default: "Other" }}</h2>
   <ul class="talk-list">
-    {%- assign items = g.items | sort: "author_sort", "last" -%}
+    {%- assign sorted = g.items | sort: "author_sort", "last" -%}
+    {%- assign with_status = sorted | where_exp: "r", "r.status" -%}
+    {%- assign without_status = sorted | where_exp: "r", "r.status == nil" -%}
+    {%- assign items = with_status | concat: without_status -%}
     {%- for r in items %}{% include resource-row.html resource=r %}{% endfor -%}
   </ul>
   {%- endunless -%}

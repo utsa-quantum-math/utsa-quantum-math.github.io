@@ -109,7 +109,9 @@ unaffected — that's a plain hash key inside a list, not a whole-page
 attribute.
 **Preprints authored by the group** are resources with `category: Preprints`:
 `contributor:` holds the author list in print order, and the abstract goes in
-the body like a talk's abstract. See "Adding a resource or preprint" below.
+the body like a talk's abstract. An optional `status:` ("To appear in
+Fundamenta Mathematicae") is shown on the index row and the page, and puts the
+resource first in its section. See "Adding a resource or preprint" below.
 `assets/resources/preprints/` is the documented home for a new preprint's
 PDF, but the group's existing papers and book drafts (the `Qbipartite_*`
 series, the games book, the logic-of-dependence book, the

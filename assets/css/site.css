@@ -108,6 +108,7 @@ h2.section {
 .compact .rowtitle { font-size: .96rem; }
 .rowsubtitle { font-family: var(--serif); font-style: italic; font-size: .9rem; color: var(--ink-muted); margin-top: .1rem; }
 .rowspeaker { font-size: .85rem; color: var(--ink-muted); margin-top: .1rem; }
+.rowstatus { font-family: var(--serif); font-style: italic; font-size: .85rem; color: var(--ink-muted); margin-top: .1rem; }
 .rowmeta { font-size: .78rem; color: var(--ink-faint); margin-top: .25rem; display: flex; gap: .9rem; flex-wrap: wrap; }
 .flag { color: #a32d2d; }
 
@@ -137,6 +138,7 @@ h2.section {
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 .rights { font-size: .8rem; color: var(--ink-faint); margin: 0 0 1.2rem; }
+.status { font-family: var(--serif); font-style: italic; color: var(--ink-muted); margin: -1rem 0 1.5rem; }
 
 /* Homepage course announcement; content comes from _data/rosetta_course.json. */
 .course-announcement{margin:1.8rem 0 2.5rem;padding:1.2rem 0 1.2rem 1.15rem;border-left:2px solid #5e2a6e}
