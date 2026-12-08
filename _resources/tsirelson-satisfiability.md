@@ -58,13 +58,13 @@ The paper draws on quantum information, model theory and descriptive set theory.
 
 **State, projection, measurement.** A state is a unit vector ψ of a Hilbert space. A measurement with outcomes 1, 2, … is a family of orthogonal projections P₁, P₂, … whose sum is the identity; outcome k has probability ⟨Pₖψ, ψ⟩.
 
-**Commuting structure.** A Hilbert space with a state and with measurements for Alice and for Bob such that each of Alice's projections commutes with each of Bob's. This is the commuting-operator description of separated laboratories; the space may be infinite-dimensional. Its correlations form the set C_qc.
+**Commuting structure.** A Hilbert space with a state and with measurements for Alice and for Bob such that each of Alice's projections commutes with each of Bob's. This is the commuting-operator description of separated laboratories; the space may be infinite-dimensional. Its correlations form the set C<sub>qc</sub>.
 
-**Finite tensor structure.** A commuting structure in which the space is a tensor product H_A ⊗ H_B of finite-dimensional spaces, Alice's operators act on H_A and Bob's on H_B. Its correlations form the set C_q; the closure of C_q is written C̄_q.
+**Finite tensor structure.** A commuting structure in which the space is a tensor product H<sub>A</sub> ⊗ H<sub>B</sub> of finite-dimensional spaces, Alice's operators act on H<sub>A</sub> and Bob's on H<sub>B</sub>. Its correlations form the set C<sub>q</sub>; the closure of C<sub>q</sub> is written C̄<sub>q</sub>.
 
-**C_qs.** The correlations of tensor products H_A ⊗ H_B of Hilbert spaces of arbitrary dimension. It lies between C_q and C̄_q.
+**C<sub>qs</sub>.** The correlations of tensor products H<sub>A</sub> ⊗ H<sub>B</sub> of Hilbert spaces of arbitrary dimension. It lies between C<sub>q</sub> and C̄<sub>q</sub>.
 
-**Tsirelson's problem.** Whether the commuting and the tensor-product descriptions give the same correlations. The *approximate form* asks whether C_qc equals C̄_q; the *exact form* asks whether every correlation in C̄_q lies in C_q.
+**Tsirelson's problem.** Whether the commuting and the tensor-product descriptions give the same correlations. The *approximate form* asks whether C<sub>qc</sub> equals C̄<sub>q</sub>; the *exact form* asks whether every correlation in C̄<sub>q</sub> lies in C<sub>q</sub>.
 
 **Quantum Bell inequality (Tsirelson inequality).** A linear inequality in the entries of the correlation that holds for every finite tensor structure and fails for some other correlation.
 
@@ -92,25 +92,25 @@ The paper draws on quantum information, model theory and descriptive set theory.
 
 **First-order condition, theory, model.** A first-order condition uses finitely many connectives and quantifiers. A theory is a set of conditions; a model of a theory is a structure satisfying all of them; a theory is satisfiable if it has a model.
 
-**L_{ω₁ω}.** The extension that also allows countable infima and suprema of formulas. A countable infimum can say "some member of this sequence of conditions holds".
+**L<sub>ω₁ω</sub>.** The extension that also allows countable infima and suprema of formulas. A countable infimum can say "some member of this sequence of conditions holds".
 
-**Dim.** The single L_{ω₁ω} condition, a countable infimum of first-order conditions Dim_d, saying that the Hilbert space is finite-dimensional, with no bound fixed in advance. Dim_d says that the dimension is at most d.
+**Dim.** The single L<sub>ω₁ω</sub> condition, a countable infimum of first-order conditions Dim<sub>d</sub>, saying that the Hilbert space is finite-dimensional, with no bound fixed in advance. Dim<sub>d</sub> says that the dimension is at most d.
 
 **Fin and Norm.** Fin says that each measurement has only finitely many outcomes with nonzero projection; Norm says only that the projections of each measurement sum to the identity in the strong operator topology. They differ in the order of a supremum over vectors and a countable infimum.
 
-**Common first-order theory.** The set of all first-order conditions true in every finite tensor structure with given outcome sets (written U_{K,L} in the paper).
+**Common first-order theory.** The set of all first-order conditions true in every finite tensor structure with given outcome sets (written U<sub>K,L</sub> in the paper).
 
-**Uniform consequence of Dim.** A first-order condition true in every model of the basic axioms satisfying Dim_d, for every d.
+**Uniform consequence of Dim.** A first-order condition true in every model of the basic axioms satisfying Dim<sub>d</sub>, for every d.
 
 **Ultrafilter limit and ultraproduct.** For a nonprincipal ultrafilter U on the natural numbers, every bounded sequence of reals has a unique U-limit. The ultraproduct of a sequence of structures is formed from bounded sequences of vectors, identified when their distance has U-limit 0. *Łoś's theorem*: the value of a first-order sentence in the ultraproduct is the U-limit of its values in the structures. It fails for countable infima, such as Dim.
 
 ### Descriptive set theory and topology
 
-**F_σ and G_δ.** A countable union of closed sets, and a countable intersection of open sets. In the boldface notation of descriptive set theory these are 𝚺⁰₂ and 𝚷⁰₂.
+**F<sub>σ</sub> and G<sub>δ</sub>.** A countable union of closed sets, and a countable intersection of open sets. In the boldface notation of descriptive set theory these are 𝚺⁰₂ and 𝚷⁰₂.
 
-**𝚺⁰₂-complete.** A set is 𝚺⁰₂-complete if it is F_σ and every F_σ subset of the Cantor space is its preimage under some continuous map (a *Wadge reduction*). Such a set is not G_δ.
+**𝚺⁰₂-complete.** A set is 𝚺⁰₂-complete if it is F<sub>σ</sub> and every F<sub>σ</sub> subset of the Cantor space is its preimage under some continuous map (a *Wadge reduction*). Such a set is not G<sub>δ</sub>.
 
-**Baire class 1.** A function is of Baire class 1 if it is a pointwise limit of continuous functions. The indicator of a set is of Baire class 1 exactly when the set is both F_σ and G_δ (in a compact metric space).
+**Baire class 1.** A function is of Baire class 1 if it is a pointwise limit of continuous functions. The indicator of a set is of Baire class 1 exactly when the set is both F<sub>σ</sub> and G<sub>δ</sub> (in a compact metric space).
 
 **Cantor set and comeager.** A Cantor set is a homeomorphic copy of the space of infinite binary sequences. A subset is comeager if it contains a countable intersection of dense open sets; by the Baire category theorem such a set is dense, and in a Cantor set it is uncountable.
 
