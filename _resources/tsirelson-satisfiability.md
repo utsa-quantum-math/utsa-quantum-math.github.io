@@ -17,7 +17,7 @@ Tsirelson’s problem asks whether two descriptions of separated quantum laborat
 
 ## Dictionary
 
-Tsirelson’s problem is studied in quantum information, in operator algebras, in computer science, in model theory and in set-theoretic topology, and each community has its own language for the same phenomena. The table below is a dictionary between these languages, limited to the correspondences used in the paper: each row expresses one notion in model theory, in descriptive set theory, in topology, in the theory of computation and in experiment. Boldface classes are topological, whereas the lightface classes of the column on computation concern finite descriptions, such as encoded games, and are not effective versions of the boldface statements about correlation arrays. The dictionary and the arguments behind it are explained in Section 6.1 of the paper.
+Tsirelson’s problem is studied in quantum information, in operator algebras, in computer science, in model theory and in set-theoretic topology, and each community has its own language for the same phenomena. The table below is a dictionary between these languages, limited to the correspondences used in the paper. The dictionary and the arguments behind it are explained in Section 6.1 of the paper.
 
 <div class="dictionary" markdown="0">
 <table>
