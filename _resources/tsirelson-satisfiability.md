@@ -21,7 +21,6 @@ Tsirelson’s problem is studied in quantum information, in operator algebras, i
 
 <div class="dictionary" markdown="0">
 <table>
-<caption>A dictionary between the languages of the paper.</caption>
 <thead>
 <tr><th scope="col">Model theory</th><th scope="col">Descriptive set theory</th><th scope="col">Topology</th><th scope="col">Computation</th><th scope="col">Experiment</th></tr>
 </thead>
