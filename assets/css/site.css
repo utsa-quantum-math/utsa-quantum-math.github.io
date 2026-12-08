@@ -149,10 +149,17 @@ h2.section {
 .course-announcement .course-announcement-instructor{font-family:var(--sans);font-size:.85rem;color:#5e2a6e}
 
 /* Wide tables in prose, such as the dictionary of the Tsirelson satisfiability page */
-.prose .dictionary { width: min(43rem, calc(100vw - 3rem)); overflow-x: auto; margin: 1.25rem 0 1.75rem; }
-.prose .dictionary table { min-width: 40rem; border-collapse: collapse; font-size: .8rem; line-height: 1.45; }
-.prose .dictionary th, .prose .dictionary td { text-align: left; vertical-align: top; padding: .45rem .55rem; }
-.prose .dictionary th { font-weight: 600; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); }
-.prose .dictionary tbody + tbody { border-top: 1px solid var(--rule); }
-.prose .dictionary tbody:last-child tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+.prose .dictionary { width: min(43rem, calc(100vw - 3rem)); overflow-x: auto; margin: 1.5rem 0 2rem;
+  border: 1px solid var(--rule); border-radius: 8px; box-shadow: 0 1px 3px rgba(3, 32, 68, .06); background: var(--paper); }
+.prose .dictionary table { min-width: 40rem; width: 100%; border-collapse: collapse; font-size: .8rem; line-height: 1.45; }
+.prose .dictionary th, .prose .dictionary td { text-align: left; vertical-align: top; padding: .55rem .6rem; }
+.prose .dictionary thead th { background: var(--midnight); color: var(--paper); font-family: var(--sans); font-size: .7rem;
+  font-weight: 600; letter-spacing: .06em; text-transform: uppercase; border-bottom: 3px solid var(--terracotta); }
+.prose .dictionary thead th:nth-child(2) { text-align: center; }
+.prose .dictionary tbody:nth-of-type(even) td { background: var(--paper-sunk); }
+.prose .dictionary tbody + tbody tr:first-child td { border-top: 1px solid var(--rule); }
 .prose .dictionary td + td { border-left: 1px solid var(--rule-faint); }
+.prose .dictionary td:first-child { color: var(--midnight); }
+.prose .dictionary td:nth-child(2) { text-align: center; }
+.prose .dictionary td:nth-child(2) .cls { display: block; font-size: 1.35rem; line-height: 1.2; color: var(--terracotta-dark); }
+.prose .dictionary tbody tr:hover td { background: #eef1f6; }
