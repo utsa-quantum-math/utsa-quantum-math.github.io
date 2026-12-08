@@ -15,6 +15,36 @@ files_first: true
 
 Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from every finite-dimensional one, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that these two failures are of different logical kinds. The first is detected by a single first-order condition, a quantum Bell inequality. The second is not detected by the first-order conditions common to the finite-dimensional structures: for fixed numbers of settings and outcomes, these conditions describe exactly the closure of their correlations, and a single axiom of the infinitary logic L<sub>ω₁ω</sub> of real-valued structures, stating that the dimension is finite, recovers the finite-dimensional correlations exactly. Descriptive set theory makes the distinction sharp. For five binary measurements per party, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure, and on an explicit curve of limits of finite-dimensional correlations, the points with a realization by tensor products of Hilbert spaces, of finite or of arbitrary dimension, are exactly those with rational parameter. Hence no sequence of statistical tests on memoryless devices, even tests that choose their settings and when to stop adaptively, decides in the limit, with error probabilities tending to zero, whether a point in the closure of the finite-dimensional correlations is realizable in finite dimension, or by tensor products of Hilbert spaces of any dimension.
 
+## Dictionary
+
+Tsirelson’s problem is studied in quantum information, in operator algebras, in computer science, in model theory and in set-theoretic topology, and each community has its own language for the same phenomena. The table below is a dictionary between these languages, limited to the correspondences used in the paper: each row expresses one notion in model theory, in descriptive set theory, in topology, in the theory of computation and in experiment. Boldface classes are topological, whereas the lightface classes of the column on computation concern finite descriptions, such as encoded games, and are not effective versions of the boldface statements about correlation arrays. The dictionary and the arguments behind it are explained in Section 6.1 of the paper.
+
+<div class="dictionary" markdown="0">
+<table>
+<caption>A dictionary between the languages of the paper.</caption>
+<thead>
+<tr><th scope="col">Model theory</th><th scope="col">Descriptive set theory</th><th scope="col">Topology</th><th scope="col">Computation</th><th scope="col">Experiment</th></tr>
+</thead>
+<tbody>
+<tr><td>the negation φ &gt; r of a condition on the correlation sentences; every open set is a countable union of such sets</td><td>𝚺⁰₁</td><td>open set</td><td>Σ⁰₁: recursively enumerable; for encoded games, value 1 against at most ½ (Ji, Natarajan, Vidick, Wright and Yuen)</td><td>confirmed by an estimate with a certified error bound, such as a violated Bell inequality</td></tr>
+<tr><td>for fixed outcome sets, the correlations of the models of a first-order theory, such as C̄<sub>q</sub></td><td>𝚷⁰₁</td><td>closed set</td><td>Π⁰₁: co-recursively enumerable; for encoded games, commuting value 1 against at most ½ (Lin)</td><td>refuted by an estimate with a certified error bound, such as one whose error ball misses the correlations of dimension at most a fixed bound</td></tr>
+<tr><td>ultraproducts and Łoś’s theorem</td><td>ultralimits along a nonprincipal ultrafilter on ℕ</td><td>a limit of correlations of models is the correlation of a model</td><td>–</td><td>a limit of ever larger finite laboratories, such as the correlations given by Slofstra’s theorem</td></tr>
+</tbody>
+<tbody>
+<tr><td>a countable disjunction of first-order conditions with a gap, such as Dim</td><td>𝚺⁰₂</td><td>F<sub>σ</sub>; here σ-compact, one compact set for each bound on the dimension</td><td>Σ⁰₂: verifiable in the limit</td><td>some finite dimension suffices, each fixed bound being refutable at finite precision</td></tr>
+<tr><td>a countable intersection of countable unions of negated conditions on the correlation sentences</td><td>𝚷⁰₂</td><td>G<sub>δ</sub></td><td>Π⁰₂: refutable in the limit; for encoded games, quantum value exactly 1 (Mousavi, Nezhadi and Yuen)</td><td>countably many properties, each confirmable at finite precision</td></tr>
+<tr><td>describable in both of the two preceding forms</td><td>𝚫⁰₂</td><td>both F<sub>σ</sub> and G<sub>δ</sub>; its indicator function is a pointwise limit of continuous functions</td><td>Δ⁰₂: limit computable</td><td>decided in the limit by tests, each with a predetermined finite number of rounds (Dembo and Peres)</td></tr>
+</tbody>
+<tbody>
+<tr><td>Henkin types of a countable fragment of L<sub>ω₁ω</sub> in a countable vocabulary; omitting types (Aubone, Dueñez and Iovino)</td><td>Polish space; Baire category, used here in two spaces: types, and correlations</td><td>a G<sub>δ</sub> subset of a compact metrizable space; inside the correlations, a Cantor set as in Hurewicz’s theorem</td><td>–</td><td>typical points of such a Cantor set have no finite-dimensional commuting realization</td></tr>
+</tbody>
+<tbody>
+<tr><td>for every ε &gt; 0, some finite tensor structure has correlation within ε of p</td><td>p ∈ C̄<sub>q</sub>, a 𝚷⁰₁ condition</td><td>p lies in the compact set C̄<sub>q</sub></td><td>undecidable for algebraically encoded p (Fu, Miller and Slofstra)</td><td>the approximate form: realizable by finite laboratories to any accuracy</td></tr>
+<tr><td>some finite tensor structure has correlation exactly p; a theory with Dim is satisfiable</td><td>p ∈ C<sub>q</sub>, a 𝚺⁰₂ condition, not 𝚷⁰₂ in general (Theorem D)</td><td>p lies in the σ-compact set C<sub>q</sub>, which need not be G<sub>δ</sub></td><td>–</td><td>the exact form: realizable by finite laboratories</td></tr>
+</tbody>
+</table>
+</div>
+
 ## Glossary
 
 The paper draws on quantum information, model theory and descriptive set theory. This glossary gives the working meaning of the terms a reader from one of these fields may not know. The precise definitions are in the paper.

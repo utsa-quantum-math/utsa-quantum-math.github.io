@@ -147,3 +147,13 @@ h2.section {
 .course-announcement-link{color:#5e2a6e;font-size:.85rem}.course-announcement a:focus-visible{outline-color:#5e2a6e}
 
 .course-announcement .course-announcement-instructor{font-family:var(--sans);font-size:.85rem;color:#5e2a6e}
+
+/* Wide tables in prose, such as the dictionary of the Tsirelson satisfiability page */
+.prose .dictionary { width: min(43rem, calc(100vw - 3rem)); overflow-x: auto; margin: 1.25rem 0 1.75rem; }
+.prose .dictionary table { min-width: 40rem; border-collapse: collapse; font-size: .8rem; line-height: 1.45; }
+.prose .dictionary caption { caption-side: bottom; text-align: left; font-style: italic; color: var(--ink-muted); padding-top: .6rem; }
+.prose .dictionary th, .prose .dictionary td { text-align: left; vertical-align: top; padding: .45rem .55rem; }
+.prose .dictionary th { font-weight: 600; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.prose .dictionary tbody + tbody { border-top: 1px solid var(--rule); }
+.prose .dictionary tbody:last-child tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+.prose .dictionary td + td { border-left: 1px solid var(--rule-faint); }
