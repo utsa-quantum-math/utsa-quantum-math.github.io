@@ -48,6 +48,8 @@ Tsirelson’s problem is studied in quantum information, in operator algebras, i
 
 The paper draws on quantum information, model theory and descriptive set theory. This glossary gives the working meaning of the terms a reader from one of these fields may not know. The precise definitions are in the paper.
 
+<div class="glossary" markdown="1">
+
 ### Experiments and quantum theory
 
 **Setting and outcome.** In each round of a Bell experiment, Alice chooses one of finitely many measurements (her *setting* x) and records its *outcome* k; Bob does the same with setting y and outcome l.
@@ -111,3 +113,5 @@ The paper draws on quantum information, model theory and descriptive set theory.
 **Baire class 1.** A function is of Baire class 1 if it is a pointwise limit of continuous functions. The indicator of a set is of Baire class 1 exactly when the set is both F_σ and G_δ (in a compact metric space).
 
 **Cantor set and comeager.** A Cantor set is a homeomorphic copy of the space of infinite binary sequences. A subset is comeager if it contains a countable intersection of dense open sets; by the Baire category theorem such a set is dense, and in a Cantor set it is uncountable.
+
+</div>

@@ -163,3 +163,10 @@ h2.section {
 .prose .dictionary td:nth-child(2) { text-align: center; }
 .prose .dictionary td:nth-child(2) .cls { display: block; font-size: 1.35rem; line-height: 1.2; color: var(--terracotta-dark); }
 .prose .dictionary tbody tr:hover td { background: #eef1f6; }
+
+/* Glossary entries, as on the Tsirelson satisfiability page */
+.prose .glossary h3 { font-family: var(--sans); font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--terracotta-dark); margin: 2rem 0 .8rem; padding-bottom: .35rem; border-bottom: 2px solid var(--terracotta); }
+.prose .glossary p { margin: 0 0 .6rem; padding: .55rem .85rem; background: var(--paper-sunk);
+  border-left: 3px solid var(--midnight); border-radius: 0 6px 6px 0; font-size: .97rem; line-height: 1.65; }
+.prose .glossary p > strong:first-child { color: var(--midnight); }
