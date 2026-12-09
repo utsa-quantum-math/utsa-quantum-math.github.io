@@ -94,7 +94,7 @@ The paper draws on quantum information, model theory and descriptive set theory.
 
 **L<sub>ω₁ω</sub>.** The extension that also allows countable infima and suprema of formulas. A countable infimum can say "some member of this sequence of conditions holds".
 
-**Dim.** The single L<sub>ω₁ω</sub> condition, a countable infimum of first-order conditions Dim<sub>d</sub>, saying that the Hilbert space is finite-dimensional, with no bound fixed in advance. Dim<sub>d</sub> says that the dimension is at most d.
+**Dim<sub>&lt;∞</sub>.** The single L<sub>ω₁ω</sub> condition, a countable infimum of first-order packing sentences, saying that the Hilbert space is finite-dimensional, with no bound fixed in advance. Dim<sub>≤d</sub> says that the dimension is at most d.
 
 **Fin and Norm.** Fin says that each measurement has only finitely many outcomes with nonzero projection; Norm says only that the projections of each measurement sum to the identity in the strong operator topology. They differ in the order of a supremum over vectors and a countable infimum.
 
