@@ -17,7 +17,7 @@ Tsirelson’s problem asks whether two descriptions of separated quantum laborat
 
 ## Dictionary
 
-Tsirelson’s problem is studied in quantum information, in operator algebras, in computer science, in model theory and in set-theoretic topology, and each community has its own language for the same phenomena. The table below is a dictionary between these languages, limited to the correspondences used in the paper. The dictionary and the arguments behind it are explained in Section 6.1 of the paper.
+Tsirelson’s problem is studied in quantum information, in operator algebras, in computer science, in model theory and in set-theoretic topology, and each community has its own language for the same phenomena. The table below is a dictionary between these languages, limited to the correspondences used in the paper. The dictionary and the arguments behind it are explained in Section 5.1 of the paper.
 
 <div class="dictionary" markdown="0">
 <table>
