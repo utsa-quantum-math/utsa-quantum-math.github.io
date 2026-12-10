@@ -52,7 +52,7 @@ The same distinctions in model theory, descriptive set theory, topology, computa
 </tbody>
 <tbody>
 <tr><td>for every ε &gt; 0, some finite tensor structure has correlation within ε of p</td><td>p ∈ C̄<sub>q</sub>, a 𝚷⁰₁ condition</td><td>p lies in the compact set C̄<sub>q</sub></td><td>undecidable for algebraically encoded p (<a href="https://arxiv.org/abs/2101.11087">Fu, Miller and Slofstra</a>)</td><td>the approximate form: realizable by finite laboratories to any accuracy</td></tr>
-<tr><td>some finite tensor structure has correlation exactly p; a theory with Dim is satisfiable</td><td>p ∈ C<sub>q</sub>, a 𝚺⁰₂ condition, not 𝚷⁰₂ in general (Theorem D)</td><td>p lies in the σ-compact set C<sub>q</sub>, which need not be G<sub>δ</sub></td><td>Σ⁰₁ for algebraically encoded p, and not known to be decidable (<a href="https://arxiv.org/abs/2101.11087">Fu, Miller and Slofstra</a>)</td><td>the exact form: realizable by finite laboratories</td></tr>
+<tr><td>some finite tensor structure has correlation exactly p; a theory with Dim is satisfiable</td><td>p ∈ C<sub>q</sub>, a 𝚺⁰₂ condition, not 𝚷⁰₂ in general (Theorem D)</td><td>p lies in the σ-compact set C<sub>q</sub>, which need not be G<sub>δ</sub></td><td>Σ⁰₁ for algebraically encoded p, and not known to be decidable (<a href="https://arxiv.org/abs/2101.11087">Fu, Miller and Slofstra</a>); Σ⁰₂-complete for computably approximated p (Theorem E)</td><td>the exact form: realizable by finite laboratories</td></tr>
 </tbody>
 </table>
 </div>
