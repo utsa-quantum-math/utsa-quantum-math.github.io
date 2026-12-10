@@ -9,6 +9,9 @@ files:
   - text: "Local stability in infinitary real-valued logic"
     url: /assets/notes/stability-without-compactness.pdf
     label: PDF
+  - text: "arXiv:2612.14132"
+    url: https://arxiv.org/abs/2612.14132
+    label: arXiv
 tags: [logic, topology]
 files_first: true
 ---

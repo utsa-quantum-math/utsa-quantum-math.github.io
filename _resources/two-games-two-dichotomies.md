@@ -10,6 +10,9 @@ files:
   - text: "Two games, two dichotomies: stability and independence in Banach spaces"
     url: /assets/notes/Banach_stability_dichotomy.pdf
     label: PDF
+  - text: "arXiv:2612.14133"
+    url: https://arxiv.org/abs/2612.14133
+    label: arXiv
 tags: [Banach spaces, logic, games]
 files_first: true
 ---
