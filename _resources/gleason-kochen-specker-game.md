@@ -37,6 +37,8 @@ tags: [quantum foundations, logic]
 files_first: true
 ---
 
+<!-- paper-supplements -->
+
 ## The refutation game
 
 <div class="game-embed" style="margin:1rem 0 1.5rem">

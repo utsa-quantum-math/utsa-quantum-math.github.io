@@ -1,0 +1,51 @@
+{%- assign paper = page.files | where: "label", "PDF" | first -%}
+{%- assign arxiv = page.files | where: "label", "arXiv" -%}
+{%- assign sections = content | split: "<!-- paper-supplements -->" -%}
+{%- assign abstract = sections[0] | strip -%}
+{%- assign supplements = sections[1] | strip -%}
+{%- if abstract == "" and page.summary -%}
+  {%- assign abstract = page.summary | markdownify -%}
+{%- endif -%}
+{%- capture related -%}
+  {%- for f in page.files -%}
+    {%- if f.url and f.url != paper.url and f.label != "arXiv" -%}
+      <li><a href="{{ f.url | relative_url }}">{{ f.text | escape }}</a></li>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- for link in page.top_links -%}
+    {%- assign duplicate = page.files | where: "url", link.url | first -%}
+    {%- unless duplicate -%}
+      <li><a href="{{ link.url | relative_url }}">{{ link.text | escape }}</a></li>
+    {%- endunless -%}
+  {%- endfor -%}
+{%- endcapture %}
+<nav class="paper-menu" aria-label="Paper links">
+  {%- if abstract != "" %}
+  <details class="paper-abstract">
+    <summary>Abstract</summary>
+    <div class="paper-abstract-panel prose">{{ abstract }}</div>
+  </details>
+  {%- endif %}
+  {%- if paper.url %}
+  <a class="paper-pdf" href="{{ paper.url | relative_url }}">Read the paper (PDF)</a>
+  {%- elsif page.link %}
+  <a class="paper-pdf" href="{{ page.link | relative_url }}">Read the paper</a>
+  {%- endif %}
+  {%- for f in arxiv %}
+  <a class="paper-arxiv" href="{{ f.url | relative_url }}" aria-label="Read on arXiv, {{ f.text | escape }}">
+    <img src="{{ '/assets/arxiv-horizontal.jpg' | relative_url }}" alt="" width="62" height="39">
+  </a>
+  {%- endfor %}
+  {%- unless related == "" %}
+  <a href="#paper-materials">Related materials</a>
+  {%- endunless %}
+</nav>
+{%- unless supplements == "" %}
+<div class="prose">{{ supplements }}</div>
+{%- endunless %}
+{%- unless related == "" %}
+<section class="refs" id="paper-materials" aria-labelledby="paper-materials-title">
+  <h2 class="section" id="paper-materials-title">Related materials</h2>
+  <ul>{{ related }}</ul>
+</section>
+{%- endunless %}

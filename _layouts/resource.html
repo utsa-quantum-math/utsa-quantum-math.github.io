@@ -1,7 +1,11 @@
 ---
 layout: default
 ---
-<article class="wrap{% if page.files_first %} files-first{% endif %}">
+{%- assign paper_menu = false -%}
+{%- if page.category == "Preprints" and page.url != "/resources/tsirelson-satisfiability/" -%}
+  {%- assign paper_menu = true -%}
+{%- endif -%}
+<article class="wrap{% if page.files_first and paper_menu == false %} files-first{% endif %}">
 
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="{{ '/resources/' | relative_url }}">Resources</a>
@@ -18,13 +22,13 @@ layout: default
   {%- if meta != "" %}<p class="lede">{{ meta }}</p>{% endif %}
   {%- if page.status %}<p class="status">{{ page.status }}</p>{% endif %}
 
-  {%- if page.link %}
+  {%- if page.link and paper_menu == false %}
   <div class="actions">
     <a class="btn primary" href="{{ page.link }}">Open</a>
   </div>
   {%- endif %}
 
-  {%- if page.top_links and page.top_links.size > 0 %}
+  {%- if paper_menu == false and page.top_links and page.top_links.size > 0 %}
   <div class="actions">
     {%- for t in page.top_links %}
     <a class="btn{% if forloop.first %} primary{% endif %}" href="{{ t.url | relative_url }}">{{ t.text }}</a>
@@ -33,6 +37,9 @@ layout: default
   {%- endif %}
 
   {%- if page.rights %}<p class="rights">{{ page.rights }}</p>{% endif %}
+  {%- if paper_menu %}
+    {%- include paper-menu.html %}
+  {%- else %}
   {%- capture file_list %}
   {%- if page.files and page.files.size > 0 %}
   <section class="refs">
@@ -47,6 +54,7 @@ layout: default
   {%- if page.files_first %}{{ file_list }}{% endif %}
   {%- if content != "" %}<div class="prose">{{ content }}</div>{% endif %}
   {%- unless page.files_first %}{{ file_list }}{% endunless %}
+  {%- endif %}
 
 
   {%- if page.tags and page.tags.size > 0 %}
