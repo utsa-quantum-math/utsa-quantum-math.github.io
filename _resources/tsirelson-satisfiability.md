@@ -44,74 +44,32 @@ Tsirelson’s problem is studied in quantum information, in operator algebras, i
 </table>
 </div>
 
-## Glossary
+## Commentary on the table
 
-The paper draws on quantum information, model theory and descriptive set theory. This glossary gives the working meaning of the terms a reader from one of these fields may not know. The precise definitions are in the paper.
+A *correlation* here is the whole array of joint outcome probabilities. Its entry \(p(x,y,k,l)\) is the probability that Alice obtains \(k\) and Bob obtains \(l\) when their settings are \(x\) and \(y\). A class of structures gives a set of arrays by taking the correlation of each structure in the class. Passing to this image amounts to asking whether a given array has a realization. The logical form of the axioms alone gives no general rule for the Borel class of the image.
 
-<div class="glossary" markdown="1">
+### Model theory and topology
 
-### Experiments and quantum theory
+Fix the settings and outcome labels of both parties. For a first-order theory containing the base axioms and the prescribed outcome cutoffs, Łoś’s theorem makes the set of correlations of its models closed. Given a convergent sequence of such arrays, take an ultraproduct of models realizing them. The ultraproduct still satisfies the theory, and its correlation is the limit of the arrays.
 
-**Setting and outcome.** In each round of a Bell experiment, Alice chooses one of finitely many measurements (her *setting* x) and records its *outcome* k; Bob does the same with setting y and outcome l.
+A fixed bound on the dimension of a commuting realization is first-order. Each bound therefore gives a closed subset of the finite probability cube, hence a compact set. The union over all bounds is the finite tensor set \(C_{\mathrm q}\), so this set is \(F_\sigma\). The infinitary axiom *Dim* gives the same conclusion directly. It says that a numerical infimum of nonnegative packing values is zero. In infinite dimension those values have a common positive lower bound, and in finite dimension they are eventually zero. Thus *Dim* holds precisely when some packing value vanishes. With the outcome cutoffs imposed, each such first-order vanishing condition has a closed correlation image.
 
-**Correlation.** The array p(x, y, k, l) of probabilities of the outcomes k and l given the settings x and y. For fixed numbers of settings and outcomes it is a point of a Euclidean space, and all topological statements in the paper refer to that space.
+A curve gives the obstruction in the other direction. With five settings per party, each with two possible outcome labels, the paper constructs a continuous curve in the closure of \(C_{\mathrm q}\) whose points belong to \(C_{\mathrm q}\) exactly at rational parameters. The rationals are not a \(G_\delta\) subset of the parameter interval, so \(C_{\mathrm q}\) cannot be \(G_\delta\) even relative to its closure.
 
-**State, projection, measurement.** A state is a unit vector ψ of a Hilbert space. A measurement with outcomes 1, 2, … is a family of orthogonal projections P₁, P₂, … whose sum is the identity; outcome k has probability ⟨Pₖψ, ψ⟩.
+The Henkin row records a parallel use of Baire category. For a countable fragment in a countable vocabulary, the Henkin types form a Polish space, and a category argument there yields an omitting types theorem. In the correlation space, category instead describes which points of a Cantor witness can be realized in finite dimension.
 
-**Commuting structure.** A Hilbert space with a state and with measurements for Alice and for Bob such that each of Alice's projections commutes with each of Bob's. This is the commuting-operator description of separated laboratories; the space may be infinite-dimensional. Its correlations form the set C<sub>qc</sub>.
+### Experiment
 
-**Finite tensor structure.** A commuting structure in which the space is a tensor product H<sub>A</sub> ⊗ H<sub>B</sub> of finite-dimensional spaces, Alice's operators act on H<sub>A</sub> and Bob's on H<sub>B</sub>. Its correlations form the set C<sub>q</sub>; the closure of C<sub>q</sub> is written C̄<sub>q</sub>.
+In the verification and refutation rows, an idealized observer receives estimates with certified errors tending to zero. An open property can be verified once a whole error ball lies inside it. To refute a fixed total dimension bound \(d\), it suffices for the error ball to miss \(C_{\mathrm q}^{\le d}\), the correlations admitting a single commuting realization on a Hilbert space of dimension at most \(d\).
 
-**C<sub>qs</sub>.** The correlations of tensor products H<sub>A</sub> ⊗ H<sub>B</sub> of Hilbert spaces of arbitrary dimension. It lies between C<sub>q</sub> and C̄<sub>q</sub>.
+A dimension witness typically uses a bound on each party’s *local* space. A linear inequality valid under that bound is also valid on the convex hull of the corresponding correlations. It therefore cannot detect points in that hull that require mixing different bounded strategies. In the total-dimension set above, the bound applies to one realization of the entire array, including any mixture produced by a shared random choice of strategy independent of the settings.
 
-**Tsirelson's problem.** Whether the commuting and the tensor-product descriptions give the same correlations. The *approximate form* asks whether C<sub>qc</sub> equals C̄<sub>q</sub>; the *exact form* asks whether every correlation in C̄<sub>q</sub> lies in C<sub>q</sub>.
+Actual experiments give sampled frequencies. For a fixed correlation and memoryless devices, the paper shows that a set can be decided with pointwise vanishing error precisely when it is both \(F_\sigma\) and \(G_\delta\) relative to the closed set of correlations under consideration. Each test must stop almost surely on that set and may choose settings and when to stop adaptively. The criterion applies even on the promise that the unknown correlation lies in the closure of \(C_{\mathrm q}\).
 
-**Quantum Bell inequality (Tsirelson inequality).** A linear inequality in the entries of the correlation that holds for every finite tensor structure and fails for some other correlation.
+### Computation
 
-**Synchronous correlation.** A correlation for which Alice and Bob, given the same setting, never obtain different outcomes.
+The boldface classes describe subsets of correlation space. The lightface entries concern finite encodings of games or arrays. A nonlocal game specifies a distribution on pairs of settings and a rule for accepting the two outcomes given those settings. Its quantum and commuting values are the suprema of the acceptance probability over finite tensor and commuting correlations, respectively.
 
-**Strong operator topology.** Operators Tₙ converge to T in this topology when Tₙu → Tu for every vector u (pointwise convergence); convergence in the operator norm asks that ‖Tₙ − T‖ → 0 (uniform convergence on the unit ball). The two agree in finite dimension.
+For algebraically encoded arrays of fixed size, one can search through the finite dimension bounds. At each bound, quantifier elimination over the real field decides whether the array has a realization within that bound. This gives a procedure that halts on the arrays in \(C_{\mathrm q}\), and the paper leaves decidability open. The statistical result concerns decision rules even without a computability requirement.
 
-**Faithful normalized trace.** On a von Neumann algebra (a *-algebra of operators on a Hilbert space that contains the identity and is closed in the strong operator topology), a linear functional τ with τ(I) = 1, τ(ab) = τ(ba) and τ(a*a) > 0 whenever a ≠ 0.
-
-### Tests
-
-**Test.** A procedure that runs the experiment in rounds, choosing settings (possibly depending on earlier outcomes and on coin flips of its own), and then accepts or rejects. Its *acceptance probability* is a function of the correlation. A test may use a fixed number of rounds or choose adaptively when to stop.
-
-**Rounds.** The paper assumes that in each round, given what happened before, the outcomes have the probabilities given by one fixed correlation, the same in every round.
-
-**Decided in the limit.** A sequence of tests decides a set A of correlations in the limit if, at every correlation p under consideration, the probability that the nth test answers correctly whether p is in A tends to 1.
-
-**Hoeffding's inequality.** If an event has the same probability in each of N independent trials, the frequency of its occurrence differs from that probability by at least δ with probability at most 2exp(−2Nδ²).
-
-### Model theory
-
-**Real-valued logic.** Keisler's logic, in which formulas take real values instead of true or false. A *condition* has the form φ ≤ r, for a formula φ and a real number r. Formulas are built from the basic quantities (inner products, norms, values of operators) by rational multiples, sums, maxima, and the quantifiers sup and inf over the unit ball.
-
-**Structure and standard structure.** A structure interprets the symbols of the vocabulary. In a standard structure the domain is the closed unit ball of a Hilbert space and the symbols are interpreted by a state and by operators.
-
-**First-order condition, theory, model.** A first-order condition uses finitely many connectives and quantifiers. A theory is a set of conditions; a model of a theory is a structure satisfying all of them; a theory is satisfiable if it has a model.
-
-**L<sub>ω₁ω</sub>.** The extension that also allows countable infima and suprema of formulas. A countable infimum can say "some member of this sequence of conditions holds".
-
-**Dim<sub>&lt;∞</sub>.** The single L<sub>ω₁ω</sub> condition, a countable infimum of first-order packing sentences, saying that the Hilbert space is finite-dimensional, with no bound fixed in advance. Dim<sub>≤d</sub> says that the dimension is at most d.
-
-**Fin and Norm.** Fin says that each measurement has only finitely many outcomes with nonzero projection; Norm says only that the projections of each measurement sum to the identity in the strong operator topology. They differ in the order of a supremum over vectors and a countable infimum.
-
-**Common first-order theory.** The set of all first-order conditions true in every finite tensor structure with given outcome sets (written U<sub>K,L</sub> in the paper).
-
-**Uniform consequence of Dim.** A first-order condition true in every model of the basic axioms satisfying Dim<sub>d</sub>, for every d.
-
-**Ultrafilter limit and ultraproduct.** For a nonprincipal ultrafilter U on the natural numbers, every bounded sequence of reals has a unique U-limit. The ultraproduct of a sequence of structures is formed from bounded sequences of vectors, identified when their distance has U-limit 0. *Łoś's theorem*: the value of a first-order sentence in the ultraproduct is the U-limit of its values in the structures. It fails for countable infima, such as Dim.
-
-### Descriptive set theory and topology
-
-**F<sub>σ</sub> and G<sub>δ</sub>.** A countable union of closed sets, and a countable intersection of open sets. In the boldface notation of descriptive set theory these are 𝚺⁰₂ and 𝚷⁰₂.
-
-**𝚺⁰₂-complete.** A set is 𝚺⁰₂-complete if it is F<sub>σ</sub> and every F<sub>σ</sub> subset of the Cantor space is its preimage under some continuous map (a *Wadge reduction*). Such a set is not G<sub>δ</sub>.
-
-**Baire class 1.** A function is of Baire class 1 if it is a pointwise limit of continuous functions. The indicator of a set is of Baire class 1 exactly when the set is both F<sub>σ</sub> and G<sub>δ</sub> (in a compact metric space).
-
-**Cantor set and comeager.** A Cantor set is a homeomorphic copy of the space of infinite binary sequences. A subset is comeager if it contains a countable intersection of dense open sets; by the Baire category theorem such a set is dense, and in a Cantor set it is uncountable.
-
-</div>
+The last two rows distinguish approximation to arbitrary accuracy by finite tensor correlations from exact finite tensor realization. Every point of the five-setting curve has the first property, and exactly the points with rational parameter have the second.
