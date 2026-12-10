@@ -1,0 +1,178 @@
+main:has(.tsirelson-resource) {
+  padding-top: clamp(.85rem, 2.25vw, 1.65rem);
+}
+
+article.wrap:has(.tsirelson-resource) {
+  --ts-ink: #242923;
+  --ts-muted: #515b52;
+  --ts-moss: #2b5747;
+  --ts-wine: #713c50;
+  --ts-ochre: #78571e;
+  --ts-indigo: #3e4c76;
+  --ts-clay: #914e38;
+  --ts-rule: #d9d4c6;
+  max-width: 74rem;
+}
+
+article:has(.tsirelson-resource) h1 {
+  max-width: 25ch;
+  margin-bottom: .25rem;
+  color: #233d31;
+  font-size: clamp(1.85rem, 4vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -.032em;
+}
+
+article:has(.tsirelson-resource) .breadcrumb {
+  margin-bottom: .55rem;
+}
+
+article:has(.tsirelson-resource) .lede {
+  margin-bottom: .65rem;
+}
+
+article:has(.tsirelson-resource) > .rights {
+  margin: 0 0 .75rem;
+}
+
+article:has(.tsirelson-resource) > .prose {
+  max-width: none;
+  color: var(--ts-ink);
+}
+
+.tsirelson-menu {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem 1.2rem;
+  margin-bottom: 1rem;
+  padding: .48rem 0;
+  border-block: 1px solid var(--ts-rule);
+  font: 650 .88rem/1.5 var(--sans);
+}
+
+.tsirelson-menu a, .tsirelson-menu summary {
+  padding: .2rem 0;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.tsirelson-menu .tsirelson-dictionary-link { color: var(--ts-moss); }
+.tsirelson-menu .tsirelson-commentary-link { color: var(--ts-wine); }
+.tsirelson-menu .tsirelson-paper-link { color: var(--ts-ochre); margin-inline-start: auto; }
+
+.tsirelson-abstract summary {
+  cursor: pointer;
+  color: var(--ts-indigo);
+}
+
+.tsirelson-abstract-panel {
+  position: absolute;
+  z-index: 2;
+  inset-inline: 0;
+  top: 100%;
+  max-height: 55vh;
+  overflow: auto;
+  background: #faf8f1;
+  border: 1px solid var(--ts-rule);
+  padding: .85rem clamp(.8rem, 2vw, 1.4rem);
+  font: 400 1rem/1.65 var(--serif);
+}
+
+.prose .tsirelson-abstract-panel h2 {
+  margin: 0 0 .35rem;
+  color: var(--ts-indigo);
+}
+
+.tsirelson-abstract-panel p {
+  max-width: 75ch;
+  margin: 0;
+}
+
+.prose .tsirelson-resource #dictionary,
+.prose .tsirelson-resource #commentary-on-the-table {
+  margin: 0 0 .3rem;
+  color: var(--ts-moss);
+  font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+  font-weight: 400;
+  scroll-margin-top: 1rem;
+}
+
+.tsirelson-resource #dictionary + p {
+  margin: 0 0 .65rem;
+  color: var(--ts-muted);
+}
+
+.prose .tsirelson-resource .dictionary {
+  width: 100%;
+  margin: 0 0 1.75rem;
+  border: 0;
+  border-block: 1px solid var(--ts-rule);
+  border-radius: 0;
+  background: #fffdf8;
+  box-shadow: none;
+}
+
+.prose .tsirelson-resource .dictionary table {
+  min-width: 41rem;
+  font-size: .93rem;
+  line-height: 1.42;
+}
+
+.prose .tsirelson-resource .dictionary th,
+.prose .tsirelson-resource .dictionary td {
+  padding: .55rem .7rem;
+}
+
+.prose .tsirelson-resource .dictionary thead th {
+  background: #f6f3ea;
+  border-bottom: 2px solid currentColor;
+  font-size: .77rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.tsirelson-resource .dictionary th:nth-child(1) { color: var(--ts-indigo); }
+.tsirelson-resource .dictionary th:nth-child(2) { color: var(--ts-wine); }
+.tsirelson-resource .dictionary th:nth-child(3) { color: var(--ts-moss); }
+.tsirelson-resource .dictionary th:nth-child(4) { color: var(--ts-ochre); }
+.tsirelson-resource .dictionary th:nth-child(5) { color: var(--ts-clay); }
+
+.prose .tsirelson-resource .dictionary tbody td {
+  background: #fffdf8;
+  border-top: 1px solid #e9e5da;
+}
+
+.prose .tsirelson-resource .dictionary tbody + tbody tr:first-child td {
+  border-top-color: #bcb7a8;
+}
+
+.prose .tsirelson-resource .dictionary td:nth-child(2) .cls {
+  color: var(--ts-wine);
+  font-size: 1.1rem;
+}
+
+.prose .tsirelson-resource .dictionary tbody tr:hover td {
+  background: #f3f4ea;
+}
+
+.prose .tsirelson-resource #commentary-on-the-table {
+  border-top: 1px solid var(--ts-rule);
+  padding-top: .95rem;
+  color: var(--ts-wine);
+}
+
+.tsirelson-resource > p {
+  max-width: 75ch;
+}
+
+.prose .tsirelson-resource > h3 {
+  color: var(--ts-wine);
+  font-size: 1.25rem;
+}
+
+@media (max-width: 37rem) {
+  .tsirelson-menu { gap: .25rem .85rem; }
+  .tsirelson-menu .tsirelson-paper-link { margin-inline-start: 0; }
+}

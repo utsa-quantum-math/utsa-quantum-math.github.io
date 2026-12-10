@@ -10,17 +10,30 @@ files:
     url: /assets/notes/tsirelson_satisfiability.pdf
     label: PDF
 tags: [quantum foundations, logic, topology]
-files_first: true
+stylesheet: /assets/css/tsirelson-satisfiability.css
 ---
 
-Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from the set of finite-dimensional ones, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that these two failures are of different logical kinds. The first is detected by a single first-order condition, a quantum Bell inequality, i.e., a linear inequality in the entries of the correlation that every finite tensor structure satisfies and that this correlation violates. The second is compatible with every first-order condition common to the finite-dimensional structures: for fixed numbers of settings and outcomes, these conditions describe exactly the closure of their correlations, and a single axiom of the infinitary logic L<sub>ω₁ω</sub> of real-valued structures, stating that the dimension is finite, recovers the finite-dimensional correlations exactly. Descriptive set theory makes the distinction sharp. For five settings with two outcomes each, on each side, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure, and on an explicit curve of limits of finite-dimensional correlations, the points with a realization by tensor products of Hilbert spaces, of finite or of arbitrary dimension, are exactly those with rational parameter. Hence no sequence of statistical tests on memoryless devices, even tests that choose their settings and when to stop adaptively, decides in the limit, with error probabilities tending to zero, whether a point in the closure of the finite-dimensional correlations is realizable in finite dimension, or by tensor products of Hilbert spaces of any dimension.
+<div class="tsirelson-resource" markdown="1">
+
+<nav class="tsirelson-menu" aria-label="On this page" markdown="0">
+  <a class="tsirelson-dictionary-link" href="#dictionary">Dictionary</a>
+  <a class="tsirelson-commentary-link" href="#commentary-on-the-table">Table commentary</a>
+  <details class="tsirelson-abstract">
+    <summary>Abstract</summary>
+    <div class="tsirelson-abstract-panel">
+      <h2>Abstract</h2>
+      <p>Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from the set of finite-dimensional ones, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that these two failures are of different logical kinds. The first is detected by a single first-order condition, a quantum Bell inequality, i.e., a linear inequality in the entries of the correlation that every finite tensor structure satisfies and that this correlation violates. The second is compatible with every first-order condition common to the finite-dimensional structures: for fixed numbers of settings and outcomes, these conditions describe exactly the closure of their correlations, and a single axiom of the infinitary logic L<sub>ω₁ω</sub> of real-valued structures, stating that the dimension is finite, recovers the finite-dimensional correlations exactly. Descriptive set theory makes the distinction sharp. For five settings with two outcomes each, on each side, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure, and on an explicit curve of limits of finite-dimensional correlations, the points with a realization by tensor products of Hilbert spaces, of finite or of arbitrary dimension, are exactly those with rational parameter. Hence no sequence of statistical tests on memoryless devices, even tests that choose their settings and when to stop adaptively, decides in the limit, with error probabilities tending to zero, whether a point in the closure of the finite-dimensional correlations is realizable in finite dimension, or by tensor products of Hilbert spaces of any dimension.</p>
+    </div>
+  </details>
+  <a class="tsirelson-paper-link" href="{{ page.files.first.url | relative_url }}">Read the paper (PDF)</a>
+</nav>
 
 ## Dictionary
 
-Tsirelson’s problem is studied in quantum information, in operator algebras, in computer science, in model theory and in set-theoretic topology, and each community has its own language for the same phenomena. The table below is a dictionary between these languages, limited to the correspondences used in the paper. The dictionary and the arguments behind it are explained in Section 5.1 of the paper.
+The same distinctions in model theory, descriptive set theory, topology, computation, and experiment.
 
-<div class="dictionary" markdown="0">
-<table>
+<div class="dictionary" role="region" aria-label="Dictionary table" tabindex="0" markdown="0">
+<table aria-label="Dictionary across five disciplines">
 <thead>
 <tr><th scope="col">Model theory</th><th scope="col">Descriptive set theory</th><th scope="col">Topology</th><th scope="col">Computation</th><th scope="col">Experiment</th></tr>
 </thead>
@@ -45,6 +58,8 @@ Tsirelson’s problem is studied in quantum information, in operator algebras, i
 </div>
 
 ## Commentary on the table
+
+The commentary follows Section 5.1 of the paper.
 
 A *correlation* here is the whole array of joint outcome probabilities. Its entry \\(p(x,y,k,l)\\) is the probability that Alice obtains \\(k\\) and Bob obtains \\(l\\) when their settings are \\(x\\) and \\(y\\). A class of structures gives a set of arrays by taking the correlation of each structure in the class. Passing to this image amounts to asking whether a given array has a realization. The logical form of the axioms alone gives no general rule for the Borel class of the image.
 
@@ -73,3 +88,5 @@ The boldface classes describe subsets of correlation space. The lightface entrie
 For algebraically encoded arrays of fixed size, one can search through the finite dimension bounds. At each bound, quantifier elimination over the real field decides whether the array has a realization within that bound. This gives a procedure that halts on the arrays in \\(C_{\mathrm q}\\), and the paper leaves decidability open. The statistical result concerns decision rules even without a computability requirement.
 
 The last two rows distinguish approximation to arbitrary accuracy by finite tensor correlations from exact finite tensor realization. Every point of the five-setting curve has the first property, and exactly the points with rational parameter have the second.
+
+</div>
