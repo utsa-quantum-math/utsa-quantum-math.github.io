@@ -30,7 +30,7 @@ contributor: "José A. Morales Escalante"
 
 # Optional. Publication status of a preprint, shown under the author list on
 # the index row and on the page, e.g. "To appear in Fundamenta Mathematicae".
-# Resources with a status are listed first in their section on /resources/.
+# Preprints are listed by author. In other sections, resources with a status appear first.
 # status: "To appear in ..."
 
 # Optional. A copyright or license line shown on the resource page, e.g.
