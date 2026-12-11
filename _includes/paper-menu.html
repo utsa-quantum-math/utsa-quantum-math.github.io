@@ -39,7 +39,7 @@
   {%- for f in pdfs offset: 1 %}
     {%- assign menu_link = page.top_links | where: "url", f.url | first %}
     {%- if menu_link %}
-  <a class="paper-pdf" href="{{ f.url | relative_url }}">{{ menu_link.text | escape }}</a>
+  <a class="paper-pdf" href="{{ f.url | relative_url }}">{{ menu_link.text | escape }}{% if menu_link.emphasis %} <em>{{ menu_link.emphasis | escape }}</em>{% endif %}</a>
     {%- endif %}
   {%- endfor %}
   {%- for f in arxiv %}

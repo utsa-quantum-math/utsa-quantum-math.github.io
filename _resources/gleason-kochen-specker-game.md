@@ -10,7 +10,8 @@ top_links:
     url: /assets/notes/GKS.pdf
   - text: "arXiv:2611.05656"
     url: https://arxiv.org/abs/2611.05656
-  - text: "Paper companion (PDF)"
+  - text: "Paper companion"
+    emphasis: "for a general audience"
     url: /assets/notes/GKS-contributions.pdf
   - text: "Watch the refutation game"
     url: /assets/notes/GKS_game_animation.html
