@@ -1,4 +1,5 @@
-{%- assign paper = page.files | where: "label", "PDF" | first -%}
+{%- assign pdfs = page.files | where: "label", "PDF" -%}
+{%- assign paper = pdfs | first -%}
 {%- assign arxiv = page.files | where: "label", "arXiv" -%}
 {%- assign sections = content | split: "<!-- paper-supplements -->" -%}
 {%- assign abstract = sections[0] | strip -%}
@@ -8,6 +9,10 @@
 {%- endif -%}
 {%- capture related -%}
   {%- for f in page.files -%}
+    {%- assign menu_link = page.top_links | where: "url", f.url | first -%}
+    {%- if menu_link and f.label == "PDF" -%}
+      {%- continue -%}
+    {%- endif -%}
     {%- if f.url and f.url != paper.url and f.label != "arXiv" -%}
       <li><a href="{{ f.url | relative_url }}">{{ f.text | escape }}</a></li>
     {%- endif -%}
@@ -31,6 +36,12 @@
   {%- elsif page.link %}
   <a class="paper-pdf" href="{{ page.link | relative_url }}">Read the paper</a>
   {%- endif %}
+  {%- for f in pdfs offset: 1 %}
+    {%- assign menu_link = page.top_links | where: "url", f.url | first %}
+    {%- if menu_link %}
+  <a class="paper-pdf" href="{{ f.url | relative_url }}">{{ menu_link.text | escape }}</a>
+    {%- endif %}
+  {%- endfor %}
   {%- for f in arxiv %}
   <a class="paper-arxiv" href="{{ f.url | relative_url }}" aria-label="Read on arXiv, {{ f.text | escape }}">
     <img src="{{ '/assets/arxiv-horizontal.jpg' | relative_url }}" alt="" width="62" height="39">
