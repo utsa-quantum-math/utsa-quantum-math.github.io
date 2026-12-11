@@ -1,10 +1,10 @@
 ---
-title: "Contextuality without compactness"
+title: "Contextuality beyond finite configurations"
 category: Preprints
-author_sort: "Aubone Iovino  Contextuality without compactness"
+author_sort: "Aubone Iovino  Contextuality beyond finite configurations"
 contributor: "Olivia Aubone and José Iovino"
 rights: "© 2026 Olivia Aubone and José Iovino. All rights reserved. Work in progress: please link to this page rather than posting copies."
-summary: "We prove that every contradiction with the axioms of countably additive quantum probability has a refutation in which every branch ends, after finitely many steps, in finitely many conditions that no model satisfies together. Compactness fails in this setting, and contextuality is the witness: assigning to every event a predetermined, context-independent value of zero or one contradicts the axioms, although every finite subset of the axioms together with this hypothesis has a model. Consequently, where Kochen and Specker refute such assignments with one fixed finite configuration of rays, every refutation here must branch infinitely. The standard models of the axioms are exactly the density-operator measures of Gleason’s theorem, and the sets of probabilities that the language defines uniformly across them are exactly the σ-projective sets, a class strictly larger than the projective sets. This classification is a theorem of ZFC, although ZFC does not decide whether all of these sets are Lebesgue measurable."
+summary: "Every contradiction in countably additive quantum probability can be exposed in finitely many steps, even when no finite set of the assumptions involved is contradictory. Contextuality is the example: assigning to every event a predetermined, context-independent value of zero or one contradicts the axioms, yet is consistent with every finite subset of them, whereas Kochen and Specker refute such assignments with a single finite configuration of rays, which no finite part of our axioms forces to exist. We also show that the standard models of the axioms are exactly the density-operator measures of Gleason’s theorem, and that the sets of probabilities definable by one formula uniformly across them are exactly the σ-projective sets; this classification is a theorem of ZFC, although ZFC does not decide whether all of these sets are Lebesgue measurable."
 top_links:
   - text: "Read the paper (PDF)"
     url: /assets/notes/GKS.pdf
@@ -15,7 +15,7 @@ top_links:
   - text: "Watch the refutation game"
     url: /assets/notes/GKS_game_animation.html
 files:
-  - text: "Contextuality without compactness"
+  - text: "Contextuality beyond finite configurations"
     url: /assets/notes/GKS.pdf
     label: PDF
   - text: "How mathematical logic refutes a hidden world: a note on what the paper brings to physics, logic and mathematics"
