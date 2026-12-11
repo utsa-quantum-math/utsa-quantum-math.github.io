@@ -1,10 +1,10 @@
 ---
-title: "Contextuality beyond finite configurations"
+title: "Finite refutations in countably additive quantum probability"
 category: Preprints
-author_sort: "Aubone Iovino  Contextuality beyond finite configurations"
+author_sort: "Aubone Iovino  Finite refutations in countably additive quantum probability"
 contributor: "Olivia Aubone and José Iovino"
 rights: "© 2026 Olivia Aubone and José Iovino. All rights reserved. Work in progress: please link to this page rather than posting copies."
-summary: "Countably additive quantum probability, the setting of Gleason’s theorem, is not finitary: its axioms speak of infinite sums, so a contradiction with them need not follow from finitely many of them. We axiomatize this theory and show that every contradiction with it can nevertheless be exposed by finitely many questions, each chosen in light of the answers to the earlier ones. Contextuality provides a contradiction of this kind: assigning to every event a predetermined, context-independent value of zero or one contradicts the axioms, although every finite subset of the axioms together with this hypothesis has a model. We also show that in the standard models, whose events are the closed subspaces of a separable infinite-dimensional complex Hilbert space, the probability measures are exactly the density-operator measures of Gleason’s theorem. The sets of probabilities definable by one formula of our language uniformly across these models are exactly the σ-projective sets, a class strictly larger than the projective sets; this classification is a theorem of ZFC, although ZFC does not prove that all of these sets are Lebesgue measurable."
+summary: "Countably additive quantum probability, the setting of Gleason’s theorem, is not finitary: its axioms speak of infinite sums, so a contradiction with them need not follow from finitely many of them. We axiomatize this theory and show that every contradiction with it can nevertheless be exposed by finitely many questions, each chosen in light of the answers to the earlier ones. Kochen–Specker noncontextuality provides a contradiction of this kind: assigning to every event a predetermined, context-independent value of zero or one contradicts the axioms, although every finite subset of the axioms together with this hypothesis has a model. We also show that in the standard models, whose events are the closed subspaces of a separable infinite-dimensional complex Hilbert space, the probability measures are exactly the density-operator measures of Gleason’s theorem. The sets of probabilities definable by one formula of our language uniformly across these models are exactly the σ-projective sets, a class strictly larger than the projective sets; this classification is a theorem of ZFC, although ZFC does not prove that all of these sets are Lebesgue measurable."
 top_links:
   - text: "Read the paper (PDF)"
     url: /assets/notes/GKS.pdf
@@ -15,7 +15,7 @@ top_links:
   - text: "Watch the refutation game"
     url: /assets/notes/GKS_game_animation.html
 files:
-  - text: "Contextuality beyond finite configurations"
+  - text: "Finite refutations in countably additive quantum probability"
     url: /assets/notes/GKS.pdf
     label: PDF
   - text: "How mathematical logic refutes a hidden world: a note on what the paper brings to physics, logic and mathematics"
