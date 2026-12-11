@@ -39,12 +39,6 @@ files_first: true
 
 <!-- paper-supplements -->
 
-## The refutation game
-
-<div class="game-embed" style="margin:1rem 0 1.5rem">
-<iframe src="/assets/notes/GKS_game_animation.html" title="The refutation game, animated" loading="lazy" style="display:block;width:100%;height:860px;border:1px solid #e3dce8;border-radius:10px;background:#fff"></iframe>
-</div>
-
 ## For contrast: a fixed finite configuration
 
 <div class="ks49-embed" style="margin:1rem 0 0">
@@ -53,3 +47,8 @@ files_first: true
 
 <p style="margin:.4rem 0 1.5rem;font-size:.95rem;color:#5b5360">A fixed finite configuration of 49 rays, found by our computer search, refutes predetermined outcomes in three dimensions. In the paper's infinite-dimensional, countably additive setting no finite set of axioms does, and the refutation must adapt to the builder's answers and branch infinitely.</p>
 
+## The refutation game
+
+<div class="game-embed" style="margin:1rem 0 1.5rem">
+<iframe src="/assets/notes/GKS_game_animation.html" title="The refutation game, animated" loading="lazy" style="display:block;width:100%;height:860px;border:1px solid #e3dce8;border-radius:10px;background:#fff"></iframe>
+</div>
