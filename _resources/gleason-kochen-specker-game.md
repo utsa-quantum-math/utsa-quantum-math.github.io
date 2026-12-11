@@ -1,10 +1,10 @@
 ---
-title: "Finite refutations in countably additive quantum probability"
+title: "Contextuality without compactness"
 category: Preprints
-author_sort: "Aubone Iovino  Finite refutations in countably additive quantum probability"
+author_sort: "Aubone Iovino  Contextuality without compactness"
 contributor: "Olivia Aubone and José Iovino"
 rights: "© 2026 Olivia Aubone and José Iovino. All rights reserved. Work in progress: please link to this page rather than posting copies."
-summary: "Predetermined, context-independent outcomes are refuted by an adaptive strategy whose every play ends in a finite contradiction, although no finite set of axioms is inconsistent; a completeness theorem shows that every inconsistent countable theory of closed conditions has a refutation of this kind."
+summary: "We prove that every contradiction with the axioms of countably additive quantum probability, Kochen–Specker contextuality included, is witnessed by finite obstructions, although compactness fails: the hypothesis of predetermined, context-independent outcomes contradicts the axioms, yet is consistent with every finite set of them. The standard models of the axioms are exactly the density-operator measures of Gleason’s theorem. The sets of probabilities that the language defines uniformly across these models are exactly the σ-projective sets, a class strictly larger than the projective sets; the classification is a theorem of ZFC, although ZFC does not decide whether all of these sets are Lebesgue measurable."
 top_links:
   - text: "Read the paper (PDF)"
     url: /assets/notes/GKS.pdf
@@ -15,7 +15,7 @@ top_links:
   - text: "Watch the refutation game"
     url: /assets/notes/GKS_game_animation.html
 files:
-  - text: "Finite refutations in countably additive quantum probability"
+  - text: "Contextuality without compactness"
     url: /assets/notes/GKS.pdf
     label: PDF
   - text: "How mathematical logic refutes a hidden world: a note on what the paper brings to physics, logic and mathematics"
