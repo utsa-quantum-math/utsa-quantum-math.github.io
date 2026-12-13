@@ -1,9 +1,9 @@
 ---
 title: "Tsirelson’s problem as a question of satisfiability"
 category: Preprints
-author_sort: "Aubone Iovino Tall  Tsirelson's problem as a question of satisfiability"
-contributor: "Olivia Aubone, José Iovino and Franklin D. Tall"
-rights: "© 2026 Olivia Aubone, José Iovino and Franklin D. Tall. All rights reserved. Work in progress: please link to this page rather than posting copies."
+author_sort: "Iovino Tall  Tsirelson's problem as a question of satisfiability"
+contributor: "José Iovino and Franklin D. Tall"
+rights: "© 2026 José Iovino and Franklin D. Tall. All rights reserved. Work in progress: please link to this page rather than posting copies."
 summary: "Tsirelson’s problem asks whether two descriptions of separated quantum laboratories, by commuting operators on one Hilbert space and by tensor products of finite-dimensional spaces, predict the same correlations. The answer is negative in two ways: by the theorem of Ji, Natarajan, Vidick, Wright and Yuen, some commuting correlation lies at a positive distance from the finite-dimensional ones, and by Slofstra’s theorem, some limit of finite-dimensional correlations is not itself one. We show that the two failures are of different logical kinds. Every commuting correlation outside the closure of the finite-dimensional ones violates a single first-order condition, a linear Bell inequality valid on all finite-dimensional correlations. Every point of the closure has a realization that satisfies the entire first-order theory common to the finite-dimensional structures. For fixed numbers of settings and outcomes, this theory describes exactly the closure; together with a single axiom of the infinitary logic L_ω₁ω of real-valued structures, stating that the dimension is finite, it recovers the finite-dimensional correlations. For five settings per party with two outcomes each, the set of finite-dimensional correlations is 𝚺⁰₂-complete, even relative to its closure: on an explicit curve, the points realizable by tensor products of Hilbert spaces, of finite or of arbitrary dimension, are exactly those with rational parameter. Under computable maps, the set is also complete for the second level of the arithmetical hierarchy. Consequently, no sequence of statistical tests on memoryless devices, even adaptive ones, decides on the closure, with error probabilities tending to zero, whether a correlation is realizable in finite dimension."
 files:
   - text: "Tsirelson’s problem as a question of satisfiability"
