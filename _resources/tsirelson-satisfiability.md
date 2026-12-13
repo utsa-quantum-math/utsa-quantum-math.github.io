@@ -73,7 +73,7 @@ The dictionary above is Table 1 of the paper, discussed in Section 7. We recall 
 
 *Correlation sentences.* For each entry there is an atomic sentence \\(c_{x,y,k,l}\\), the *correlation sentence*, whose value in a structure is the entry \\(p(x,y,k,l)\\) of its correlation (Section 1.2). A sentence built from the correlation sentences by first-order connectives is thus a continuous function of the correlation.
 
-*Theories.* \\(T\\) is the set of first-order conditions saying that the operators are projections forming measurements and that Alice's commute with Bob's (Section 1.2). \\(U_{K,L}\\) is the first-order theory common to the finite tensor structures with outcomes in \\([K]\\) and \\([L]\\) (Introduction; Section 4.3).
+*Theories.* \\(T\\) is the set of first-order conditions saying that the operators are projections, that those of each measurement are mutually orthogonal, and that Alice's commute with Bob's (Section 1.2). \\(U_{K,L}\\) is the first-order theory common to the finite tensor structures with outcomes in \\([K]\\) and \\([L]\\) (Introduction; Section 4.3).
 
 *Finiteness.* The condition \\(\\mathrm{Fin}\\) says that every measurement has finitely many outcomes, and \\(\\mathrm{Dim}\\) that the space is finite-dimensional (Definitions 2.1 and 2.3; Propositions 2.2 and 2.4). Here \\(\\mathrm{Dim}\\) is \\(\\bigwedge_{m\\ge2}\\pi_m\\le0\\), a countable infimum, where the first-order sentence \\(\\pi_m\\) is positive exactly when the unit ball contains \\(m\\) vectors pairwise more than \\(\\tfrac12\\) apart. For each \\(d\\), the first-order condition \\(\\mathrm{Dim}_{\\le d}\\) says that the dimension is at most \\(d\\).
 
