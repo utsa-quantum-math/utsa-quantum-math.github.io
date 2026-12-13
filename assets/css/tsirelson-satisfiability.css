@@ -172,6 +172,17 @@ article:has(.tsirelson-resource) > .prose {
   font-size: 1.25rem;
 }
 
+.tsirelson-glossary > p,
+.tsirelson-rows > p {
+  max-width: 75ch;
+}
+
+/* The terms defined in the glossary and the label of each row of the commentary. */
+.prose .tsirelson-glossary > p > em,
+.prose .tsirelson-rows > p > em:first-child {
+  color: var(--ts-indigo);
+}
+
 @media (max-width: 37rem) {
   .tsirelson-menu { gap: .25rem .85rem; }
 }

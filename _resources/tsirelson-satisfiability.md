@@ -61,9 +61,11 @@ The same distinctions in model theory, descriptive set theory, topology, computa
 
 The dictionary above is Table 1 of the paper, discussed in Section 5.1. We recall the notions it uses, with the places where the paper defines them, and then take its rows in turn, with the results that establish each entry; all numbers refer to the current version of the paper.
 
-### Basic notions
+### Glossary
 
-*Correlations.* Alice chooses a setting \\(x\\) in a finite set \\(X\\) and obtains an outcome \\(k\\); Bob chooses \\(y\\in Y\\) and obtains \\(l\\). The *correlation* of the experiment is the array of the numbers \\(p(x,y,k,l)\\), the probability of the outcomes \\(k\\) and \\(l\\) under the settings \\(x\\) and \\(y\\). With outcomes in \\([K]=\\{1,\\dots,K\\}\\) and \\([L]\\), correlations are points of the Euclidean space \\(\\mathbb R^{X\\times Y\\times[K]\\times[L]}\\) (Introduction).
+<div class="tsirelson-glossary" markdown="1">
+
+*Correlations.* Alice chooses a setting \\(x\\) in a finite set \\(X\\) and obtains an outcome \\(k\\); Bob chooses \\(y\\in Y\\) and obtains \\(l\\). The *correlation* of the experiment is the array of the numbers \\(p(x,y,k,l)\\), defined as the probability of the outcomes \\(k\\) and \\(l\\) under the settings \\(x\\) and \\(y\\). With outcomes in \\([K]=\\{1,\\dots,K\\}\\) and \\([L]\\), correlations are points of the Euclidean space \\(\\mathbb R^{X\\times Y\\times[K]\\times[L]}\\) (Introduction).
 
 *Two descriptions of separate laboratories.* In a *commuting structure*, Alice's and Bob's measurements are projections on one Hilbert space, of any dimension, and each of Alice's commutes with each of Bob's. A *finite tensor structure* is one in which the space is a tensor product \\(H_A\\otimes H_B\\) of finite-dimensional spaces and each party acts on its own factor. We write \\(C_{\\mathrm q}\\) for the correlations of finite tensor structures, \\(\\overline{C_{\\mathrm q}}\\) for its closure, \\(C_{\\mathrm{qc}}\\) for the correlations of commuting structures, and \\(C_{\\mathrm q}^{\\le d}\\) for the correlations of commuting structures on spaces of total dimension at most \\(d\\) (Introduction; Notation 4.3).
 
@@ -81,7 +83,11 @@ The dictionary above is Table 1 of the paper, discussed in Section 5.1. We recal
 
 *Finite descriptions.* A *nonlocal game* consists of a probability distribution on pairs of settings and a rule that accepts or rejects each pair of settings with each pair of outcomes. Its *quantum value* and *commuting value* are the suprema of the probability of acceptance over finite tensor structures and over commuting structures (Introduction, footnote). An *encoded* game, or an *algebraically encoded* array, is one given by a finite description, the input of an algorithm; the lightface classes of the column on computation concern such descriptions, except in Theorem E.
 
+</div>
+
 ### Row by row
+
+<div class="tsirelson-rows" markdown="1">
 
 *Open sets (\\(\\boldsymbol\\Sigma^0_1\\)).* A set of the form \\(\\varphi>r\\), with \\(\\varphi\\) built from the correlation sentences by first-order connectives, is open, and the sets of this form, already for \\(\\varphi\\) a minimum of linear functions of the entries, generate every open set by countable unions. For an observer who receives estimates of the correlation with certified error bounds, that is, balls that contain the correlation and whose radii tend to zero, an open property is confirmed once a ball lies inside it. The violation of a Bell inequality is such a property; by Theorem A, every point of \\(C_{\\mathrm{qc}}\\setminus\\overline{C_{\\mathrm q}}\\) violates a single quantum Bell inequality (Section 4.1). For encoded games, distinguishing quantum value \\(1\\) from quantum value at most \\(\\tfrac12\\) is recursively enumerable, and complete for that class, by the theorem of Ji, Natarajan, Vidick, Wright and Yuen.
 
@@ -98,5 +104,7 @@ The dictionary above is Table 1 of the paper, discussed in Section 5.1. We recal
 *Baire category.* The row records two uses of Baire category. In logic, Aubone, Dueñez and Iovino showed that the Henkin types of a countable fragment of \\(L_{\\omega_1\\omega}\\) form a \\(G_\\delta\\) subset of a compact metrizable space, and that the omitting types theorem is an instance of the Baire category theorem (Section 5.1). In correlation space, \\(C_{\\mathrm q}\\) fails to be \\(G_\\delta\\) exactly when \\(\\overline{C_{\\mathrm q}}\\) contains a Cantor set \\(C\\) in which \\(C\\cap C_{\\mathrm q}\\) is countable and dense (Proposition 5.5, Hurewicz's criterion, Section 5.3); the points of \\(C\\) outside the countable set \\(C\\cap C_{\\mathrm q}\\) form a comeager subset of \\(C\\). Tests that become reliable at the points of \\(C\\cap C_{\\mathrm q}\\) accept wrongly infinitely often at the points of a comeager subset of \\(C\\setminus C_{\\mathrm q}\\) (Corollary 5.12).
 
 *The approximate and the exact form.* The last two rows restate the two forms of Tsirelson's problem for a fixed array \\(p\\). The theory \\(\\Sigma_{p,\\varepsilon}\\) has a model for every \\(\\varepsilon>0\\) exactly when \\(p\\in\\overline{C_{\\mathrm q}}\\), and \\(\\Sigma_{p,0}\\) has a model exactly when \\(p\\in C_{\\mathrm q}\\) (Proposition 3.3; Corollary 3.4). For five settings with two outcomes each, the witness that \\(C_{\\mathrm q}\\) is not \\(G_\\delta\\) is a curve in \\(\\overline{C_{\\mathrm q}}\\) whose points lie in \\(C_{\\mathrm q}\\) exactly when the parameter is rational (Lemma 5.1, Theorem D); the same holds for tensor products of Hilbert spaces of arbitrary dimension (Corollary 5.2). For algebraically encoded arrays, membership in \\(C_{\\mathrm q}\\) is recursively enumerable (Section 5.1); Fu, Miller and Slofstra showed that membership in \\(\\overline{C_{\\mathrm q}}\\) is undecidable, and whether membership in \\(C_{\\mathrm q}\\) is decidable is open. Under computable maps, \\(C_{\\mathrm q}\\) is complete for \\(\\Sigma^0_2\\) (Theorem E and Corollary 5.3, Section 5.2).
+
+</div>
 
 </div>
