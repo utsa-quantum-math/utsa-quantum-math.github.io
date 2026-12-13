@@ -32,9 +32,9 @@
   </details>
   {%- endif %}
   {%- if paper.url %}
-  <a class="paper-pdf" href="{{ paper.url | relative_url }}">Read the paper (PDF)</a>
+  <a class="paper-pdf" href="{{ paper.url | relative_url }}">Download the paper (PDF)</a>
   {%- elsif page.link %}
-  <a class="paper-pdf" href="{{ page.link | relative_url }}">Read the paper</a>
+  <a class="paper-pdf" href="{{ page.link | relative_url }}">Download the paper</a>
   {%- endif %}
   {%- for f in pdfs offset: 1 %}
     {%- assign menu_link = page.top_links | where: "url", f.url | first %}
