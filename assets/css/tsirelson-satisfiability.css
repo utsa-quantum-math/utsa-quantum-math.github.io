@@ -60,7 +60,7 @@ article:has(.tsirelson-resource) > .prose {
 
 .tsirelson-menu .tsirelson-dictionary-link { color: var(--ts-moss); }
 .tsirelson-menu .tsirelson-commentary-link { color: var(--ts-wine); }
-.tsirelson-menu .tsirelson-paper-link { color: var(--ts-ochre); margin-inline-start: auto; }
+.tsirelson-menu .tsirelson-paper-link { color: var(--ts-ochre); }
 
 .tsirelson-abstract summary {
   cursor: pointer;
@@ -174,5 +174,4 @@ article:has(.tsirelson-resource) > .prose {
 
 @media (max-width: 37rem) {
   .tsirelson-menu { gap: .25rem .85rem; }
-  .tsirelson-menu .tsirelson-paper-link { margin-inline-start: 0; }
 }
