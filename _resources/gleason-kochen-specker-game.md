@@ -8,7 +8,7 @@ summary: "Countably additive quantum probability is not finitary: its axioms spe
 top_links:
   - text: "Download the paper (PDF)"
     url: /assets/notes/GKS.pdf
-  - text: "What the paper contributes: How mathematical logic refutes a hidden world"
+  - text: "How mathematical logic refutes a hidden world"
     url: /assets/notes/GKS-contributions.pdf
   - text: "arXiv:2611.05656"
     url: https://arxiv.org/abs/2611.05656
@@ -18,7 +18,7 @@ files:
   - text: "Finite refutations in countably additive quantum probability"
     url: /assets/notes/GKS.pdf
     label: PDF
-  - text: "How mathematical logic refutes a hidden world: what our paper contributes, for a general mathematical audience"
+  - text: "How mathematical logic refutes a hidden world"
     url: /assets/notes/GKS-contributions.pdf
     label: PDF
   - text: "arXiv:2611.05656"
