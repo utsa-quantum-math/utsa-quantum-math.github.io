@@ -47,7 +47,7 @@
     <img src="{{ '/assets/arxiv-horizontal.jpg' | relative_url }}" alt="" width="62" height="39">
   </a>
   {%- endfor %}
-  {%- unless related == "" %}
+  {%- unless related == "" or page.hide_related_link %}
   <a href="#paper-materials">Related materials</a>
   {%- endunless %}
 </nav>

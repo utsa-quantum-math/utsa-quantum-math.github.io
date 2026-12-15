@@ -35,6 +35,7 @@ files:
     label: Interactive
 tags: [quantum foundations, logic]
 files_first: true
+hide_related_link: true
 ---
 
 <!-- paper-supplements -->
