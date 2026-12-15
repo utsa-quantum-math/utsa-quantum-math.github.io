@@ -10,17 +10,11 @@ top_links:
     url: /assets/notes/GKS.pdf
   - text: "arXiv:2611.05656"
     url: https://arxiv.org/abs/2611.05656
-  - text: "Paper companion"
-    emphasis: "for a general audience"
-    url: /assets/notes/GKS-contributions.pdf
   - text: "Watch the refutation game"
     url: /assets/notes/GKS_game_animation.html
 files:
   - text: "Finite refutations in countably additive quantum probability"
     url: /assets/notes/GKS.pdf
-    label: PDF
-  - text: "How mathematical logic refutes a hidden world: a note on what the paper brings to physics, logic and mathematics"
-    url: /assets/notes/GKS-contributions.pdf
     label: PDF
   - text: "arXiv:2611.05656"
     url: https://arxiv.org/abs/2611.05656
