@@ -68,10 +68,10 @@ Tsirelson asked whether two classes of correlations are equal, and three distinc
 <text x="252" y="88">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text><line x1="252" y1="68" x2="275" y2="68" stroke="#000" stroke-width="1.3"/>
 <text x="186" y="174">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text>
 <circle cx="510" cy="183" r="4"/><text x="516" y="203" font-size="17">p</text>
-<circle cx="312" cy="177" r="4"/><text x="318" y="197" font-size="17">q</text>
+<circle cx="407" cy="228" r="4"/><text x="413" y="248" font-size="17">q</text>
 </g>
 </svg>
-<figcaption><span>\(q\in\overline{C_{\mathrm q}}\setminus C_{\mathrm q}\) (<a href="https://arxiv.org/abs/1703.08618">Slofstra</a>): a model of \(U_{K,L}\) realizes it; only Dim excludes it.</span><span>\(p\in C_{\mathrm{qc}}\setminus\overline{C_{\mathrm q}}\) (<a href="https://arxiv.org/abs/2001.04383">Ji, Natarajan, Vidick, Wright and Yuen</a>): one Bell inequality refutes it.</span></figcaption>
+<figcaption><span>\(q\in\overline{C_{\mathrm q}}\setminus C_{\mathrm q}\) (<a href="https://arxiv.org/abs/1703.08618">Slofstra</a>): a model of \(U_{K,L}\) realizes it; Dim excludes it.</span><span>\(p\in C_{\mathrm{qc}}\setminus\overline{C_{\mathrm q}}\) (<a href="https://arxiv.org/abs/2001.04383">Ji, Natarajan, Vidick, Wright and Yuen</a>): one Bell inequality refutes it.</span></figcaption>
 </figure>
 
 ## Notation
