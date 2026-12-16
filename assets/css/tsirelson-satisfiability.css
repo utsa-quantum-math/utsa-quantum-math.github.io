@@ -191,11 +191,12 @@ article:has(.tsirelson-resource) > .prose {
 .tsirelson-resource .ts-classes .cx { color: #b3261e; }
 .prose .tsirelson-resource .ts-classes table { min-width: 52rem; }
 .prose .tsirelson-resource .ts-classes td { text-align: left; vertical-align: top; }
-.tsirelson-resource .ts-classes thead th:nth-child(n) { color: var(--ts-indigo); }
+.prose .tsirelson-resource .ts-classes thead th { background: #f1edf6; }
+.tsirelson-resource .ts-classes thead th:nth-child(n) { color: #76668f; }
 .prose .tsirelson-resource .ts-classes tbody th {
   width: 17%;
-  background: #f6f3ea;
-  color: var(--ts-indigo);
+  background: #edf2f8;
+  color: #45607f;
   font-weight: 650;
   text-align: left;
   vertical-align: top;
