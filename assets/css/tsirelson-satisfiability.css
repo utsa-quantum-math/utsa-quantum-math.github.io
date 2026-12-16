@@ -192,17 +192,17 @@ article:has(.tsirelson-resource) > .prose {
 .prose .tsirelson-resource .ts-classes table { min-width: 52rem; }
 .prose .tsirelson-resource .ts-classes td { text-align: left; vertical-align: top; }
 .prose .tsirelson-resource .ts-classes thead th { background: #f1edf6; }
-.tsirelson-resource .ts-classes thead th:nth-child(n) { color: #76668f; }
+.tsirelson-resource .ts-classes thead th:nth-child(n) { color: #000; }
 .prose .tsirelson-resource .ts-classes tbody th {
   width: 17%;
   background: #edf2f8;
-  color: #45607f;
+  color: #000;
   font-weight: 650;
   text-align: left;
   vertical-align: top;
   border-top: 1px solid #e9e5da;
 }
-.tsirelson-resource .ts-classes .ts-rowgloss { display: block; margin-top: .3rem; font-weight: 400; color: var(--ts-muted); }
+.tsirelson-resource .ts-classes .ts-rowgloss { display: block; margin-top: .3rem; font-weight: 400; color: #000; }
 .tsirelson-resource .ts-classes .ts-class { font-size: 1.15em; }
 .tsirelson-resource .ts-classes .ts-cqc { color: var(--ts-moss); }
 .tsirelson-resource .ts-classes .ts-cqa { color: var(--ts-wine); }
