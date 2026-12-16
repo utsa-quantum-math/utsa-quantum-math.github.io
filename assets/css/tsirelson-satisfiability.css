@@ -91,7 +91,7 @@ article:has(.tsirelson-resource) > .prose {
 }
 
 .prose .tsirelson-resource #dictionary,
-.prose .tsirelson-resource #commentary-on-the-table {
+.prose .tsirelson-resource #notation {
   margin: 0 0 .3rem;
   color: var(--ts-moss);
   font-size: clamp(1.45rem, 2.6vw, 2.05rem);
@@ -157,7 +157,7 @@ article:has(.tsirelson-resource) > .prose {
   background: #f3f4ea;
 }
 
-.prose .tsirelson-resource #commentary-on-the-table {
+.prose .tsirelson-resource #notation {
   border-top: 1px solid var(--ts-rule);
   padding-top: .95rem;
   color: var(--ts-wine);
@@ -186,3 +186,31 @@ article:has(.tsirelson-resource) > .prose {
 @media (max-width: 37rem) {
   .tsirelson-menu { gap: .25rem .85rem; }
 }
+
+/* Table 1: three classes, four languages (site palette) */
+.tsirelson-resource .ts-classes .cx { color: #b3261e; }
+.prose .tsirelson-resource .ts-classes table { min-width: 52rem; }
+.prose .tsirelson-resource .ts-classes td { text-align: left; vertical-align: top; }
+.tsirelson-resource .ts-classes thead th:nth-child(n) { color: var(--ts-indigo); }
+.prose .tsirelson-resource .ts-classes tbody th {
+  width: 17%;
+  background: #f6f3ea;
+  color: var(--ts-indigo);
+  font-weight: 650;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid #e9e5da;
+}
+.tsirelson-resource .ts-classes .ts-rowgloss { display: block; margin-top: .3rem; font-weight: 400; color: var(--ts-muted); }
+.tsirelson-resource .ts-classes .ts-class { font-size: 1.15em; }
+.tsirelson-resource .ts-classes .ts-cqc { color: var(--ts-moss); }
+.tsirelson-resource .ts-classes .ts-cqa { color: var(--ts-wine); }
+.tsirelson-resource .ts-classes .ts-cq { color: var(--ts-indigo); }
+.tsirelson-resource .ts-venn { margin: 1.4rem auto 2rem; max-width: 40rem; }
+.tsirelson-resource .ts-venn svg { width: 100%; height: auto; display: block; }
+.tsirelson-resource .ts-venn figcaption {
+  display: flex; justify-content: space-between; gap: 1.5rem;
+  color: var(--ts-wine); font-size: .85rem; line-height: 1.45; text-align: center;
+}
+.tsirelson-resource .ts-venn figcaption span { flex: 1; }
+@media (max-width: 40rem) { .tsirelson-resource .ts-venn figcaption { flex-direction: column; } }
