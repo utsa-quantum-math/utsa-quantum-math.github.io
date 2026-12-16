@@ -63,9 +63,9 @@ Tsirelson asked whether two classes of correlations are equal, and three distinc
 <ellipse cx="246" cy="168" rx="186" ry="120" fill="rgba(113,60,80,.18)" stroke="rgba(113,60,80,.8)" stroke-width="2.4"/>
 <ellipse cx="198" cy="168" rx="96" ry="69" fill="rgba(113,60,80,.34)" stroke="rgb(113,60,80)" stroke-width="1.5" stroke-dasharray="6 4"/>
 <line x1="453" y1="27" x2="459" y2="309" stroke="rgb(113,60,80)" stroke-width="1.2" stroke-dasharray="5 4"/>
-<g fill="rgb(113,60,80)" font-family="Georgia, serif" font-style="italic" font-size="20">
+<g fill="#000" font-family="Georgia, serif" font-style="italic" font-size="20">
 <text x="510" y="82">C<tspan font-size="13" dy="5" font-style="normal">qc</tspan></text>
-<text x="252" y="88">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text><line x1="252" y1="68" x2="275" y2="68" stroke="rgb(113,60,80)" stroke-width="1.3"/>
+<text x="252" y="88">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text><line x1="252" y1="68" x2="275" y2="68" stroke="#000" stroke-width="1.3"/>
 <text x="186" y="174">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text>
 <circle cx="510" cy="183" r="4"/><text x="516" y="203" font-size="17">p</text>
 <circle cx="312" cy="177" r="4"/><text x="318" y="197" font-size="17">q</text>
