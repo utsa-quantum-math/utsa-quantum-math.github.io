@@ -52,7 +52,7 @@ Tsirelson asked whether two classes of correlations are equal, and three distinc
 <td>The correlations of the models of \(U_{K,L}\) and Dim; no first-order consequence of Dim excludes a point of \(\overline{C_{\mathrm q}}\setminus C_{\mathrm q}\).</td>
 <td><span class="cx">\(F_\sigma\)</span>: <span class="cx">\(\boldsymbol{\Sigma}^0_2\)</span>, and σ-compact. For five settings with two outcomes each, <span class="cx">\(\boldsymbol{\Sigma}^0_2\)</span>-complete and not <span class="cx">\(G_\delta\)</span> in \(\overline{C_{\mathrm q}}\), so its indicator function is not of Baire class 1; a Cantor set on the relative boundary of \(\overline{C_{\mathrm q}}\) carries the failure.</td>
 <td><span class="cx">\(\Sigma^0_2\)</span>; for five settings with two outcomes each, <span class="cx">\(\Sigma^0_2\)</span>-complete under computable maps, so, by Shoenfield's limit lemma, not limit computable.</td>
-<td>For five settings with two outcomes each, not decided in the limit on \(\overline{C_{\mathrm q}}\); tests reliable on \(C_{\mathrm q}\) accept wrongly on a comeager set.</td></tr>
+<td>For five settings with two outcomes each, not decided in the limit on \(\overline{C_{\mathrm q}}\); tests reliable on \(C_{\mathrm q}\) accept wrongly infinitely often on a comeager subset of a Cantor set.</td></tr>
 </tbody>
 </table>
 </div>
