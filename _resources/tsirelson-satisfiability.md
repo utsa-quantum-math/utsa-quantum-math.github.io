@@ -59,20 +59,8 @@ Tsirelson asked whether two classes of correlations are equal, and three distinc
 </div>
 
 <figure class="ts-venn" markdown="0">
-<svg viewBox="0 0 624 336" role="img" aria-label="The three classes, with a witness of each failure">
-<ellipse cx="312" cy="168" rx="300" ry="162" fill="rgba(113,60,80,.07)" stroke="rgba(113,60,80,.55)" stroke-width="1.5"/>
-<ellipse cx="246" cy="168" rx="186" ry="120" fill="rgba(113,60,80,.18)" stroke="rgba(113,60,80,.8)" stroke-width="2.4"/>
-<ellipse cx="198" cy="168" rx="96" ry="69" fill="rgba(113,60,80,.34)" stroke="rgb(113,60,80)" stroke-width="1.5" stroke-dasharray="6 4"/>
-<line x1="453" y1="27" x2="459" y2="309" stroke="rgb(113,60,80)" stroke-width="1.2" stroke-dasharray="5 4"/>
-<g fill="#000" font-family="Georgia, serif" font-style="italic" font-size="20">
-<text x="510" y="82">C<tspan font-size="13" dy="5" font-style="normal">qc</tspan></text>
-<text x="252" y="88">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text><line x1="252" y1="68" x2="275" y2="68" stroke="#000" stroke-width="1.3"/>
-<text x="186" y="174">C<tspan font-size="13" dy="5" font-style="normal">q</tspan></text>
-<circle cx="510" cy="183" r="4"/><text x="516" y="203" font-size="17">p</text>
-<circle cx="407" cy="228" r="4"/><text x="413" y="248" font-size="17">q</text>
-</g>
-</svg>
-<figcaption><span>\(q\in\overline{C_{\mathrm q}}\setminus C_{\mathrm q}\) (<a href="https://arxiv.org/abs/1703.08618">Slofstra</a>): a model of \(\mathrm{Th}_{\mathrm q}\) realizes it; Dim excludes it.</span><span>\(p\in C_{\mathrm{qc}}\setminus\overline{C_{\mathrm q}}\) (<a href="https://arxiv.org/abs/2001.04383">Ji, Natarajan, Vidick, Wright and Yuen</a>): one Tsirelson bound refutes it.</span></figcaption>
+<img src="{{ '/assets/notes/tsirelson_satisfiability_figure1.svg' | relative_url }}" alt="Figure 1 of the paper: the commuting correlations C_qc contain the closure of C_q, which contains C_q; a Tsirelson bound separates the point p, the first failure, from the closure; the point q, the second failure, lies on the boundary of the closure but not in C_q." style="width:100%;height:auto">
+<figcaption><span>Figure 1 of the paper: the two failures of Tsirelson's problem.</span><span>\(q\in\overline{C_{\mathrm q}}\setminus C_{\mathrm q}\) (<a href="https://arxiv.org/abs/1703.08618">Slofstra</a>); \(p\in C_{\mathrm{qc}}\setminus\overline{C_{\mathrm q}}\) (<a href="https://arxiv.org/abs/2001.04383">Ji, Natarajan, Vidick, Wright and Yuen</a>).</span></figcaption>
 </figure>
 
 ## Notation

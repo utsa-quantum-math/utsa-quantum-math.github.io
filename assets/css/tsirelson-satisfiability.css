@@ -207,7 +207,8 @@ article:has(.tsirelson-resource) > .prose {
 .tsirelson-resource .ts-classes .ts-cqc { color: var(--ts-moss); }
 .tsirelson-resource .ts-classes .ts-cqa { color: var(--ts-wine); }
 .tsirelson-resource .ts-classes .ts-cq { color: var(--ts-indigo); }
-.tsirelson-resource .ts-venn { margin: 1.4rem auto 2rem; max-width: 40rem; }
+.tsirelson-resource .ts-venn { margin: 1.4rem auto 2rem; max-width: 46rem; }
+.tsirelson-resource .ts-venn img { width: 100%; height: auto; display: block; }
 .tsirelson-resource .ts-venn svg { width: 100%; height: auto; display: block; }
 .tsirelson-resource .ts-venn figcaption {
   display: flex; justify-content: space-between; gap: 1.5rem;
