@@ -207,7 +207,9 @@ is the research assistant. Book authorship remains separate from teaching roles.
 Do not invent meeting times or enrollment details. The manuscript is not uploaded.
 
 The clickable hub has the independence property of a formula at its center,
-∃y ⋀_{i∈I} φ(a_i,y) ∧ ⋀_{i∉I} ¬φ(a_i,y), as in the book. The author rejected the
+∃x ⋀_{i∈I} φ(x,b_i) ∧ ⋀_{i∉I} ¬φ(x,b_i), as in the book. The sequence b_i
+occupies the second argument and the witness x the first, as in Shelah's
+definition and in Rosenthal's and BFT's; do not swap them. The author rejected the
 dot-matrix motif, so do not restore it. The legacy pattern SVG remains at its
 original URL but is not displayed. Colors, labels and spoke
 coordinates come from the translation data. Spokes connect readings, not theorem
