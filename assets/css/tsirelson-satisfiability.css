@@ -215,3 +215,10 @@ article:has(.tsirelson-resource) > .prose {
 }
 .tsirelson-resource .ts-venn figcaption span { flex: 1; }
 @media (max-width: 40rem) { .tsirelson-resource .ts-venn figcaption { flex-direction: column; } }
+
+.ts-tablenote {
+  font-size: 0.85em;
+  color: #555;
+  margin: 0.5em 0 0;
+  line-height: 1.4;
+}

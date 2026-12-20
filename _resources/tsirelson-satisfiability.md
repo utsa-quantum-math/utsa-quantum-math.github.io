@@ -38,23 +38,24 @@ Tsirelson asked whether two classes of correlations are equal, and three distinc
 <tr><th scope="col"></th><th scope="col">Logic</th><th scope="col">Topology</th><th scope="col">Computation</th><th scope="col">Experiment</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row"><span class="ts-class ts-cqc">\(C_{\mathrm{qc}}\)</span>: the commuting correlations.<span class="ts-rowgloss">The ambient set of both failures; the probability arrays realized in the models of the first-order theory \(T\).</span></th>
+<tr><th scope="row"><span class="ts-class ts-cqc">\(C_{\mathrm{qc}}\)</span>: the commuting correlations.<span class="ts-rowgloss">Type-definable. The ambient set of both failures; the probability arrays realized in the models of the first-order theory \(T\).</span></th>
 <td>The probability arrays realized by tuples in the models of \(T\); with Fin, every tuple on finitely many settings is a commuting structure.</td>
 <td>Closed: <span class="cx">\(\boldsymbol{\Pi}^0_1\)</span>, compact and convex.</td>
 <td>Membership is undecidable for algebraically encoded correlations, for some fixed numbers of settings and outcomes (<a href="https://arxiv.org/abs/2101.11087">Fu, Miller and Slofstra</a>); for encoded games, deciding commuting value 1 against at most ½ is <span class="cx">\(\Pi^0_1\)</span>-complete (<a href="https://arxiv.org/abs/2510.07162">Lin</a>).</td>
 <td>The set on which the tests are run.</td></tr>
-<tr><th scope="row"><span class="ts-class ts-cqa">\(\overline{C_{\mathrm q}}\)</span>: first-order definability.<span class="ts-rowgloss">A countable conjunction of first-order conditions; the approximate form. First failure: \(\overline{C_{\mathrm q}}\subsetneq C_{\mathrm{qc}}\) (<a href="https://arxiv.org/abs/2001.04383">Ji, Natarajan, Vidick, Wright and Yuen</a>).</span></th>
+<tr><th scope="row"><span class="ts-class ts-cqa">\(\overline{C_{\mathrm q}}\)</span>: first-order definability.<span class="ts-rowgloss">Type-definable: a countable conjunction of first-order conditions; the approximate form. First failure: \(\overline{C_{\mathrm q}}\subsetneq C_{\mathrm{qc}}\) (<a href="https://arxiv.org/abs/2001.04383">Ji, Natarajan, Vidick, Wright and Yuen</a>).</span></th>
 <td>The probability arrays realized by tuples in the models of \(T\) and the Tsirelson bounds; each point of \(C_{\mathrm{qc}}\setminus\overline{C_{\mathrm q}}\) is refuted by a single Tsirelson bound.</td>
 <td>Closed: <span class="cx">\(\boldsymbol{\Pi}^0_1\)</span>, and compact; its characteristic function is upper semicontinuous, a decreasing limit of continuous functions.</td>
 <td>Membership is undecidable for algebraically encoded correlations, for some fixed numbers of settings and outcomes (<a href="https://arxiv.org/abs/2101.11087">Fu, Miller and Slofstra</a>).</td>
 <td>Decided in the limit on \(C_{\mathrm{qc}}\): experiment detects the first failure.</td></tr>
-<tr><th scope="row"><span class="ts-class ts-cq">\(C_{\mathrm q}\)</span>: independence and Bourgain–Fremlin–Talagrand.<span class="ts-rowgloss">A countable disjunction of such conjunctions; the exact form. Second failure: \(C_{\mathrm q}\subsetneq\overline{C_{\mathrm q}}\) (<a href="https://arxiv.org/abs/1703.08618">Slofstra</a>).</span></th>
+<tr><th scope="row"><span class="ts-class ts-cq">\(C_{\mathrm q}\)</span>: independence and Bourgain–Fremlin–Talagrand.<span class="ts-rowgloss">Type-definable exactly when it is closed. A countable disjunction of such conjunctions; the exact form. Second failure: \(C_{\mathrm q}\subsetneq\overline{C_{\mathrm q}}\) (<a href="https://arxiv.org/abs/1703.08618">Slofstra</a>).</span></th>
 <td>The probability arrays realized by tuples in the models of \(\mathrm{Th}_{\mathrm q}\) and Dim; no first-order consequence of Dim excludes a point of \(\overline{C_{\mathrm q}}\setminus C_{\mathrm q}\).</td>
 <td><span class="cx">\(F_\sigma\)</span>: <span class="cx">\(\boldsymbol{\Sigma}^0_2\)</span>, and σ-compact. For five settings with two outcomes each, <span class="cx">\(\boldsymbol{\Sigma}^0_2\)</span>-complete and not <span class="cx">\(G_\delta\)</span> in \(\overline{C_{\mathrm q}}\), so its characteristic function is not of Baire class 1; a Cantor set on the relative boundary of \(\overline{C_{\mathrm q}}\) carries the failure.</td>
-<td><span class="cx">\(\Sigma^0_2\)</span>; for five settings with two outcomes each, <span class="cx">\(\Sigma^0_2\)</span>-complete under computable maps; along a computable sequence of correlations, the indices of its members can form a <span class="cx">\(\Sigma^0_2\)</span>-complete set, which by Shoenfield's limit lemma is not limit computable.</td>
-<td>For five settings with two outcomes each, not decided in the limit on \(\overline{C_{\mathrm q}}\); tests reliable on \(C_{\mathrm q}\) accept wrongly infinitely often on a comeager subset of a Cantor set.</td></tr>
+<td><span class="cx">\(\Sigma^0_2\)</span>; for five settings with two outcomes each, <span class="cx">\(\Sigma^0_2\)</span>-complete under computable maps; along a computable sequence of correlations, the indices of its members can form a <span class="cx">\(\Sigma^0_2\)</span>-complete set, which by Shoenfield's limit lemma is not limit computable. For algebraically encoded correlations, membership in \(C_{\mathrm q}\) is recursively enumerable.</td>
+<td>For five settings with two outcomes each, not decided in the limit on \(\overline{C_{\mathrm q}}\); tests reliable on \(C_{\mathrm q}\) that stop almost surely on a Cantor set accept wrongly infinitely often, almost surely, at each point of a comeager subset of it.</td></tr>
 </tbody>
 </table>
+<p class="ts-tablenote">Boldface denotes Borel classes; lightface denotes effective Borel or arithmetical classes. For these convex classes, type-definability by first-order conditions is equivalent to being closed.</p>
 </div>
 
 <figure class="ts-venn" markdown="0">
@@ -88,7 +89,11 @@ Tsirelson asked whether two classes of correlations are equal, and three distinc
 
 *Tsirelson bound.* An upper bound on a Bell functional, i.e., a linear functional of the correlation, valid on all finite tensor structures.
 
-*Decided in the limit.* A sequence of tests decides a set \\(A\\) in the limit on a set \\(P\\) of correlations if, at every point of \\(P\\), the probability that the \\(n\\)th test answers correctly whether the point lies in \\(A\\) tends to \\(1\\).
+*Decided in the limit.* A sequence of tests that stop almost surely on a closed set \\(P\\) of correlations decides a set \\(A\\) in the limit on \\(P\\) if, at every point of \\(P\\), the probability that the \\(n\\)th test answers correctly whether the point lies in \\(A\\) tends to \\(1\\).
+
+*\\(\\Sigma^0_2\\)-complete.* A \\(\\Sigma^0_2\\) set to which every \\(\\Sigma^0_2\\) set reduces, by continuous maps (boldface) or by computable maps (lightface).
+
+*Total dimension.* The dimension of the whole Hilbert space of a realization, as opposed to that of one party.
 
 *Baire class 1.* A function is of Baire class 1 if it is the pointwise limit of a sequence of continuous functions. By Shoenfield's limit lemma, a set is limit computable exactly when it is \\(\\Delta^0_2\\).
 
