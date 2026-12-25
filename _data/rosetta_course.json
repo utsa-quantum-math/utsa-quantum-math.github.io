@@ -26,30 +26,34 @@
             },
             {
               "number": "1.2",
-              "title": "Independent and convergent subsequences"
+              "title": "More colorings of infinite sets: a structural approach"
             },
             {
               "number": "1.3",
-              "title": "Independent sequences and pointwise closures"
+              "title": "Independent and convergent subsequences"
             },
             {
               "number": "1.4",
-              "title": "Games: predicting the value at a limiting input"
+              "title": "Independent sequences and pointwise closures"
             },
             {
               "number": "1.5",
-              "title": "Metrizability from uniform discrepancies"
+              "title": "Games: predicting the value at a limiting input"
             },
             {
               "number": "1.6",
-              "title": "Canonical compacta: Countability and separability"
+              "title": "Metrizability from uniform discrepancies"
             },
             {
               "number": "1.7",
-              "title": "The extended duplicate and the trichotomy"
+              "title": "Canonical compacta: Countability and separability"
             },
             {
               "number": "1.8",
+              "title": "The extended duplicate and the trichotomy"
+            },
+            {
+              "number": "1.9",
               "title": "Stability and the order of limits"
             }
           ]
