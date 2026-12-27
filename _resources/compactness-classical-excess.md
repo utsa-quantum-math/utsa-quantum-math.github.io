@@ -9,7 +9,7 @@ files:
   - text: "Compactness and the classical excess"
     url: /assets/notes/compactness_classical_excess.pdf
     label: PDF
-tags: [contextuality, general probabilistic theories, compactness, ultraproducts, Loeb measures]
+tags: [contextuality, general probabilistic theories, compactness, ultraproducts]
 files_first: true
 ---
 
